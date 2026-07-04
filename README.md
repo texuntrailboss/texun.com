@@ -64,3 +64,4 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 
 Freely Given — Freely Give — No Rights Reserved  
 Russell H. Ritchey · texun.com
+Deploy test July 4
