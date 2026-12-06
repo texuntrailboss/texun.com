@@ -7,30 +7,33 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 
 ```
 /
-├── index.html                    Main site — all tabs (Home, About, Poetry,
-│                                 Publications, Domains, Doodles, Art,
-│                                 Advertising, Merchandise, The Reveal ★)
-├── style.css                     Site-wide styles
-├── README.md                     This file
-├── CNAME                         Domain: texun.com
-├── LICENSE                       CC0-1.0
-├── The_Voyager_Transmission.docx Speculative fiction — Part 1
-├── The_Harrowing.docx            Speculative fiction — Part 2
-├── The_Tuesday_Class.docx        Speculative fiction — Part 3
-├── The_Transmission.docx         Omnibus — all three parts
-├── The_Transmission.pdf          Omnibus — PDF edition
-├── The_Transmission.html         Omnibus — read online
+├── index.html                    Main site — tabs: Home, ★ New Book, Library, About
+│                                 (deep links: #home, #book, #library, #about)
+├── assets/                       favicon.png, texun-marque.png, texun-plaque.png
+├── style.css                     Styles used by older pages
+├── README.md · CNAME · LICENSE
+├── The_Transmission.html         The Transmission — read online
+├── The_Transmission.pdf          The Transmission — PDF
+├── i-thought-thats-what-you-meant/
+│   ├── read.html                 The whole book, read online, with all 18 plates
+│   ├── I_Thought_Thats_What_You_Meant.pdf                 Reading PDF (cover + book)
+│   ├── I_Thought_Thats_What_You_Meant.epub                Kindle / EPUB
+│   ├── I_Thought_Thats_What_You_Meant.docx                Word
+│   ├── I_Thought_Thats_What_You_Meant_Interior_6x9.pdf    Paperback interior, 82 pages
+│   ├── I_Thought_Thats_What_You_Meant_Paperback_Cover.pdf Paperback wraparound cover
+│   ├── I_Thought_Thats_What_You_Meant_Cover.jpg           Front cover, 1600 x 2560
+│   ├── I_Thought_Thats_What_You_Meant_LaTeX.zip           Complete source for every edition
+│   ├── cover-600.jpg · og-image.jpg                       Page and link-preview images
+│   ├── plates/                   18 plates, full size
+│   └── thumbs/                   18 plates, gallery size
 └── the-beginning/
-    ├── index.html                Flowchart entry point — clickable argument map
-    │                             with six-stage prose reader behind each node
-    │                             and Give Forward node at the bottom
-    ├── read.html                 Straight-through read — all six stages,
-    │                             no clicking, ends with Give Forward block
-    ├── the-beginning.pdf         Downloadable PDF — full argument, print-ready
-    └── assets/
-        ├── beginning.css         Subdirectory styles (dark chart + prose reader)
-        └── beginning.js          Panel logic, view switching, copy share text
+    ├── index.html                Flowchart entry point
+    ├── read.html                 Straight-through read
+    ├── the-beginning.pdf         Downloadable PDF
+    └── assets/                   beginning.css, beginning.js
 ```
+
+Not linked from the site, kept only for the record: The_Voyager_Transmission.docx, The_Harrowing.docx, The_Tuesday_Class.docx, The_Transmission.docx, "The_Beginning-2026-06-15 .JPG".
 
 ## The Beginning — how it works
 
