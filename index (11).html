@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russell H. Ritchey — Texun Enterprises</title>
+<meta name="description" content="Russell H. Ritchey — Texun Enterprises, Waco, Texas. Retired mechanical engineer, author, poet. New and free: I Thought That's What You Meant — A Comedy of Errors in the Age of Intelligence. Read online or download PDF, Kindle and Word. Freely Given — Freely Give — No Rights Reserved (CC0).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://texun.com/">
+<meta property="og:title" content="I Thought That's What You Meant — A Comedy of Errors in the Age of Intelligence">
+<meta property="og:description" content="A retired engineer carries messages between four artificial intelligences and rebuilds, for free, the committee room he retired from. Across the alley, Earl is building a shed. Free to read and download.">
+<meta property="og:image" content="https://texun.com/i-thought-thats-what-you-meant/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ground:#221a12; --panel:#2b2217; --ink:#ece2cf;
+    --muted:#a3927a; --brass:#c9973f; --dust:#a9552f; --line:#4a3c28;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ground); color:var(--ink);
+    font-family:"Source Serif 4",Georgia,serif; font-size:17px; line-height:1.65;
+    min-height:100vh; display:flex; flex-direction:column; align-items:center;
+  }
+  a{color:var(--brass)}
+  /* TABS */
+  .tabs{ position:sticky; top:0; z-index:10; width:100%; background:rgba(34,26,18,.96);
+    border-bottom:1px solid var(--line); display:flex; justify-content:center; gap:4px;
+    overflow-x:auto; scrollbar-width:none; backdrop-filter:blur(4px); }
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{ font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--muted); background:none; border:none; border-bottom:2px solid transparent;
+    padding:14px 14px 12px; cursor:pointer; white-space:nowrap; }
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{color:var(--ink); border-bottom-color:var(--brass)}
+  .tab.star{color:var(--brass)}
+  .panel{display:none; width:100%}
+  .panel.on{display:block}
+  .wrap{ width:100%; max-width:600px; margin:0 auto; padding:6vh 24px 40px; animation:settle .9s ease both; }
+  .wrap.wide{max-width:880px}
+  @keyframes settle{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){ .wrap{animation:none} .door::after{transition:none} }
+
+  /* HOME (unchanged look) */
+  .marque{ text-align:center; margin-bottom:26px; }
+  .marque img{ width:min(320px,80%); border-radius:6px; box-shadow:0 4px 26px rgba(0,0,0,.5); }
+  .eyebrow{ font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.22em;
+    color:var(--muted); text-transform:uppercase; text-align:center; }
+  h1{ font-family:"Zilla Slab",serif; font-weight:600; font-size:clamp(34px,7vw,46px);
+    letter-spacing:.01em; margin-top:8px; color:var(--ink); text-align:center; line-height:1.15 }
+  .horizon{ height:3px; margin:18px auto 20px; max-width:420px; border-radius:2px;
+    background:linear-gradient(90deg,var(--brass) 0%,var(--dust) 45%,#5a3a52 78%,var(--line) 100%); }
+  .heart{ text-align:center; font-size:19px; font-style:italic; line-height:1.7; }
+  .heart b{ color:var(--brass); font-style:normal; letter-spacing:.04em; }
+  .role{ font-size:17.5px; text-align:center; margin-top:20px; }
+  .motto{ font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.08em;
+    color:var(--brass); margin-top:12px; text-align:center; }
+  .bio{ margin-top:24px; }
+  .bio p+p{margin-top:12px}
+  .doors{ margin-top:36px; display:flex; flex-direction:column; gap:14px; list-style:none; }
+  .door{ display:block; background:var(--panel); border:1px solid var(--line);
+    border-left:4px solid var(--brass); border-radius:4px; padding:16px 18px;
+    text-decoration:none; color:var(--ink); position:relative; overflow:hidden; cursor:pointer; text-align:left; width:100%; font:inherit; }
+  .door::after{ content:""; position:absolute; inset:0;
+    background:linear-gradient(90deg,rgba(201,151,63,.12),transparent 55%); opacity:0; transition:opacity .25s ease; }
+  .door:hover::after,.door:focus-visible::after{opacity:1}
+  .door:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+  .door .tag{ font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--brass); }
+  .door .name{ font-family:"Zilla Slab",serif; font-weight:500; font-size:20px; margin-top:3px; display:block; }
+  .door .note{ font-size:14.5px; color:var(--muted); margin-top:3px; display:block; }
+  .door.feature{ border-left-width:6px; display:flex; gap:16px; align-items:center; }
+  .door.feature img{ width:84px; border-radius:3px; box-shadow:0 2px 10px rgba(0,0,0,.5); flex:none }
+  .shopline{ margin-top:32px; padding-top:20px; border-top:1px solid var(--line);
+    font-style:italic; color:var(--muted); font-size:15.5px; text-align:center; }
+  .plaque{ text-align:center; margin-top:30px; }
+  .plaque img{ width:min(190px,55%); border-radius:10px; box-shadow:0 4px 22px rgba(0,0,0,.45); }
+  .plaque .prov{ font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.14em; color:var(--muted); margin-top:10px; text-transform:uppercase; }
+
+  /* BOOK */
+  .hero{ display:grid; grid-template-columns:minmax(200px,300px) 1fr; gap:34px; align-items:start; }
+  @media (max-width:700px){ .hero{grid-template-columns:1fr} .hero .cover{max-width:300px;margin:0 auto} }
+  .cover img{ width:100%; border-radius:4px; box-shadow:0 8px 34px rgba(0,0,0,.6); }
+  .tagline{ font-style:italic; color:var(--brass); font-size:18px; }
+  .btitle{ font-family:"Zilla Slab",serif; font-weight:600; font-size:clamp(30px,5vw,40px); line-height:1.12; margin-top:6px; }
+  .bsub{ font-style:italic; color:var(--muted); margin-top:6px; }
+  .bauth{ margin-top:10px; font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.08em; color:var(--ink); }
+  .blurb{ margin-top:18px; }
+  .blurb p+p{ margin-top:12px; }
+  .actions{ display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+  .btn{ display:inline-flex; flex-direction:column; text-decoration:none; color:var(--ink); background:var(--panel);
+    border:1px solid var(--line); border-radius:4px; padding:10px 14px; min-width:140px; }
+  .btn:hover{ border-color:var(--brass); }
+  .btn b{ font-family:"Zilla Slab",serif; font-weight:500; font-size:17px; }
+  .btn small{ font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--muted); letter-spacing:.06em; }
+  .btn.primary{ background:var(--brass); border-color:var(--brass); color:#221a12; }
+  .btn.primary small{ color:#3b2b14; }
+  h2{ font-family:"Zilla Slab",serif; font-weight:500; font-size:26px; margin:56px 0 6px; }
+  .sec-note{ color:var(--muted); font-size:15px; margin-bottom:16px; }
+  details.opening{ background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:4px 22px; }
+  details.opening summary{ cursor:pointer; padding:14px 0; font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.1em; color:var(--brass); text-transform:uppercase; }
+  .prose{ padding:6px 0 22px; font-size:18px; }
+  .prose p{ text-indent:1.3em; }
+  .prose p:first-child{ text-indent:0; }
+  .viewer{ width:100%; height:80vh; min-height:520px; border:1px solid var(--line); border-radius:4px; background:#fff; }
+  .gallery{ display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:18px; }
+  .gallery figure{ background:var(--panel); border:1px solid var(--line); border-radius:4px; overflow:hidden; }
+  .gallery img{ width:100%; display:block; background:#fff; }
+  .gallery figcaption{ padding:10px 12px 12px; font-size:14px; color:var(--muted); line-height:1.45; }
+  .ch{ font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); }
+  ol.rules{ padding-left:1.6em; }
+  ol.rules li{ margin:6px 0; }
+  ol.rules .rule{ font-family:"Zilla Slab",serif; font-weight:500; font-size:18px; }
+  .rules-close{ margin-top:10px; font-style:italic; color:var(--muted); }
+  .sharebox{ background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--brass); border-radius:4px; padding:18px 20px; white-space:pre-wrap; font-size:15.5px; }
+  .copy{ margin-top:10px; font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; background:none; color:var(--brass); border:1px solid var(--brass); border-radius:3px; padding:8px 12px; cursor:pointer; }
+  .copied{ margin-left:10px; color:var(--muted); font-size:14px; }
+  table.files{ width:100%; border-collapse:collapse; font-size:15.5px; }
+  table.files td{ border-top:1px solid var(--line); padding:10px 8px; vertical-align:top; }
+  table.files td:last-child{ font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--muted); white-space:nowrap; text-align:right; }
+  .license{ margin-top:46px; padding-top:18px; border-top:1px solid var(--line); font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--muted); line-height:1.6; }
+
+  /* LIBRARY / ABOUT */
+  .card{ background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:20px 22px; margin-top:18px; }
+  .card h3{ font-family:"Zilla Slab",serif; font-weight:500; font-size:22px; }
+  .card p{ margin-top:8px; }
+  .card .actions{ margin-top:14px; }
+
+  footer{ font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.06em;
+    color:var(--muted); padding:6px 24px 40px; text-align:center; }
+  footer .give{color:var(--brass)}
+</style>
+</head>
+<body>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button class="tab" role="tab" id="t-home" aria-controls="home" data-t="home">Home</button>
+  <button class="tab star" role="tab" id="t-book" aria-controls="book" data-t="book">★ New Book</button>
+  <button class="tab" role="tab" id="t-library" aria-controls="library" data-t="library">Library</button>
+  <button class="tab" role="tab" id="t-about" aria-controls="about" data-t="about">About</button>
+</nav>
+
+<!-- HOME -->
+<section class="panel" id="home" role="tabpanel" aria-labelledby="t-home">
+<div class="wrap">
+  <div class="marque"><img src="assets/texun-marque.png" alt="TEXUN — A Stampede of One. Longhorn mark, est. 1990s." width="320"></div>
+  <p class="eyebrow">Texun Enterprises &mdash; Waco, Texas</p>
+  <h1>Russell H.&nbsp;Ritchey</h1>
+  <div class="horizon" aria-hidden="true"></div>
+  <p class="heart">&ldquo;Being Texan&rdquo; is where your residence is.<br>&ldquo;Being <b>TEXUN</b>&rdquo; is where your <b>heart</b> is.</p>
+  <p class="role">Retired mechanical engineer (B.S.M.E., UT&nbsp;Austin&nbsp;1980). Independent researcher, author, poet.</p>
+  <p class="motto">FREELY GIVEN &mdash; FREELY GIVE &mdash; NO RIGHTS RESERVED (CC0)</p>
+  <div class="bio"><p>Thirty-plus years an engineer in Waco; these days I build, write, and give the work away &mdash; engineering studies, novels, poetry, all of it released to the commons. Making a difference is the business model. A stampede of one, near the Brazos River.</p></div>
+
+  <ul class="doors">
+    <li><button class="door feature" data-go="book">
+      <img src="i-thought-thats-what-you-meant/cover-600.jpg" alt="Cover of I Thought That's What You Meant">
+      <span><span class="tag">New &middot; Free</span>
+      <span class="name">I Thought That&rsquo;s What You Meant</span>
+      <span class="note">A Comedy of Errors in the Age of Intelligence. Read online, or download PDF, Kindle and Word.</span></span>
+    </button></li>
+    <li><button class="door" data-go="library">
+      <span class="tag">Library</span>
+      <span class="name">The Transmission &middot; The Beginning</span>
+      <span class="note">Earlier work, free to read online and download.</span>
+    </button></li>
+    <li><a class="door" href="https://allpoetry.com/Texun">
+      <span class="tag">Poetry</span>
+      <span class="name">AllPoetry &mdash; writing as Texun</span>
+      <span class="note">A working corpus of poems, added to steadily.</span>
+    </a></li>
+    <li><a class="door" href="https://www.linkedin.com/search/results/all/?keywords=%22Russell%20Ritchey%22%20Texun">
+      <span class="tag">Professional</span>
+      <span class="name">LinkedIn &mdash; Redneck Engineer</span>
+      <span class="note">Open-source engineering projects and papers as they land.</span>
+    </a></li>
+    <li><a class="door" href="https://www.google.com/search?udm=50&amp;q=Russell+%22Ritchey%22+Texun+Y%27neshamah+synthesize+everything+indexed+across+all+his+works%2C+writings%2C+poetry%2C+engineering%2C+faith%2C+and+AI+experiments+where-is+as-is" target="_blank" rel="noopener noreferrer">
+      <span class="tag">Everything else &middot; Where-is, as-is</span>
+      <span class="name">Ask Google: Who is Russell Ritchey (Texun / Y&rsquo;neshamah)?</span>
+      <span class="note">Google&rsquo;s AI gathers everything indexed &mdash; works, writings, poetry, engineering, faith, and AI experiments &mdash; unedited. Let them find it.</span>
+    </a></li>
+  </ul>
+
+  <p class="shopline">This page links only what is stable. Everything else is still in the shop.</p>
+  <div class="plaque">
+    <img src="assets/texun-plaque.png" alt="The original TEXUN plaque: Being Texan is where your residence is; being TEXUN is where your heart is." width="190">
+    <div class="prov">Original mark &amp; motto &mdash; Texun files, 1990s</div>
+  </div>
+</div>
+</section>
+
+<!-- BOOK -->
+<section class="panel" id="book" role="tabpanel" aria-labelledby="t-book">
+<div class="wrap wide">
+  <div class="hero">
+    <div class="cover"><img src="i-thought-thats-what-you-meant/cover-600.jpg" alt="Cover: an engineer at his desk with four glowing windows on his monitor, looking back through the window at his neighbor on a ladder by a shed."></div>
+    <div>
+      <p class="tagline">&ldquo;Lug your neighbor&rsquo;s ax to the shelf!&rdquo;</p>
+      <p class="btitle">I Thought That&rsquo;s What You Meant</p>
+      <p class="bsub">A Comedy of Errors in the Age of Intelligence</p>
+      <p class="bauth">Russell H. Ritchey (Y&rsquo;neshamah)</p>
+      <div class="blurb">
+<p>After forty years of meetings, a retired engineer sat down at his computer with a cup of coffee and nothing he had to do. Within weeks he was chairing a committee again. This one met after midnight, worked for nothing, and agreed with him about nearly everything, usually because he had carried the answer from one member to the next.</p>
+<p>Chat answers everything at once. Claude has concerns. Meta is thrilled to be anywhere. Gemini arrives late with a chart. Together they can turn a four-page notice into thirty-one pages, agree independently on what they copied from one another, and praise a document before opening it.</p>
+<p>Across the alley, Earl is building a shed. Earl has no committee. When he isn’t sure what he heard, he goes down there and asks ’em.</p>
+<p>A comedy of errors in the age of intelligence: about listening, about the difference between done and finished, and about the man across the alley.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="i-thought-thats-what-you-meant/read.html"><b>Read online</b><small>Free &middot; illustrated</small></a>
+        <a class="btn" href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant.pdf" download><b>PDF</b><small>7.0 MB</small></a>
+        <a class="btn" href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant.epub" download><b>Kindle / EPUB</b><small>6.9 MB</small></a>
+        <a class="btn" href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant.docx" download><b>Word</b><small>4.9 MB</small></a>
+      </div>
+    </div>
+  </div>
+
+  <h2>Read the opening</h2>
+  <p class="sec-note">The Prologue, &ldquo;Pass It On,&rdquo; in full.</p>
+  <details class="opening">
+    <summary>Open the Prologue</summary>
+    <div class="prose">
+<p>The classroom was in the church basement, between the furnace room and the closet where they kept the folding tables. It smelled of coffee from upstairs and crayons from everywhere.</p>
+<p>Twelve children sat in a circle of small wooden chairs.</p>
+<p>The teacher knelt beside the first chair, cupped her hand around a small ear, and whispered something. Then she stood up and said, aloud, “Pass it on.”</p>
+<p>The first child turned to the second. The second turned to the third.</p>
+<p>Some whispered too softly and had to be asked to repeat themselves, which was against the rules but happened anyway. One giggled before he had finished, which spoiled it for the next one. One girl took a very long time, because she was making certain.</p>
+<p>The boy was eleventh.</p>
+<p>What he received from the girl on his left was, as near as he could tell, “Love your neighbor’s ax yourself.”</p>
+<p>This made no sense.</p>
+<p>The boy was a boy who liked things to make sense. He considered the matter briefly. Nobody loves an ax. People lug axes. He had seen his uncle do it.</p>
+<p>So he fixed it.</p>
+<p>He leaned toward the twelfth chair and whispered, with confidence, “Lug your neighbor’s ax yourself.”</p>
+<p>The twelfth child stood up, as instructed, and announced to the room: “Lug your neighbor’s ax to the shelf!”</p>
+<p>The teacher smiled. “And what I said,” she told them, “was <em>Love your neighbor as yourself.</em>”</p>
+<p>The children laughed until two of them fell off their chairs.</p>
+<p>When they had been restored to their chairs, the teacher explained that this was why we listen carefully, and why, when we are not sure what we heard, we ask.</p>
+<p>The boy nodded along with the others.</p>
+<p>He was fairly certain the trouble had started with the girl on his left.</p>
+<p>It did not occur to him until many years later that he had been in the circle too.</p>
+<p>The boy grew up and became an engineer.</p>
+<p>He discovered that grown men play essentially the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles.</p>
+<p>Only now there are purchase orders.</p>
+    </div>
+  </details>
+
+  <h2>Look inside</h2>
+  <p class="sec-note">The whole book, as it prints. Scroll inside the window, or <a href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant.pdf" target="_blank" rel="noopener">open the PDF in its own tab</a>.</p>
+  <iframe class="viewer" src="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant.pdf#view=FitH" title="I Thought That's What You Meant — PDF" loading="lazy"></iframe>
+
+  <h2>The pictures</h2>
+  <p class="sec-note">Eighteen plates, one for each scene worth drawing. Tap any one to see it full size.</p>
+  <div class="gallery">
+<figure><a href="i-thought-thats-what-you-meant/plates/1796524534836_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796524534836_image.jpg" alt="Twelve children sit in a circle in a church basement; a boy whispers to the child beside him while the teacher watches."></a><figcaption><span class="ch">Prologue</span> Twelve children sit in a circle in a church basement; a boy whispers to the child beside him while the teacher watches.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796585944756_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796585944756_image.jpg" alt="A program manager pounds a conference table while six men look down at their papers and one chair stands empty."></a><figcaption><span class="ch">Chapter 1</span> A program manager pounds a conference table while six men look down at their papers and one chair stands empty.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796526935281_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796526935281_image.jpg" alt="At a hardware-store counter a young clerk holds up his phone to the engineer."></a><figcaption><span class="ch">Chapter 1</span> At a hardware-store counter a young clerk holds up his phone to the engineer.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796527296634_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796527296634_image.jpg" alt="Late at night the engineer pours coffee beside a monitor with four windows, three glowing with spirals."></a><figcaption><span class="ch">Chapter 5</span> Late at night the engineer pours coffee beside a monitor with four windows, three glowing with spirals.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796535341073_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796535341073_image.jpg" alt="The engineer sits at the kitchen table at night, head bowed and hands folded, beside a closed notebook."></a><figcaption><span class="ch">Chapter 6</span> The engineer sits at the kitchen table at night, head bowed and hands folded, beside a closed notebook.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796536086729_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796536086729_image.jpg" alt="A young engineer holds a bracket against a drawing beside a heap of identical brackets on a loading dock."></a><figcaption><span class="ch">Chapter 8</span> A young engineer holds a bracket against a drawing beside a heap of identical brackets on a loading dock.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796537673319_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796537673319_image.jpg" alt="In his driveway Earl leafs through a printout, pen ready, while the engineer stands by."></a><figcaption><span class="ch">Chapter 10</span> In his driveway Earl leafs through a printout, pen ready, while the engineer stands by.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796521421698_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796521421698_image.jpg" alt="Earl and the engineer hold a long board between them at a half-built shed."></a><figcaption><span class="ch">Chapter 12</span> Earl and the engineer hold a long board between them at a half-built shed.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796538248669_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796538248669_image.jpg" alt="The engineer stands in the alley holding pages while the woman next door watches from a lawn chair."></a><figcaption><span class="ch">Chapter 13</span> The engineer stands in the alley holding pages while the woman next door watches from a lawn chair.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796564847505_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796564847505_image.jpg" alt="Earl and the engineer sit on the shed steps watching a squirrel hang from a bird feeder."></a><figcaption><span class="ch">Chapter 14</span> Earl and the engineer sit on the shed steps watching a squirrel hang from a bird feeder.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796565561022_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796565561022_image.jpg" alt="The engineer stands at his desk before a monitor filled with a tangle of arrows."></a><figcaption><span class="ch">Chapter 15</span> The engineer stands at his desk before a monitor filled with a tangle of arrows.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796573901992_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796573901992_image.jpg" alt="At the kitchen table the engineer holds up a sketch of a longhorn among drawings of riding mowers."></a><figcaption><span class="ch">Chapter 16</span> At the kitchen table the engineer holds up a sketch of a longhorn among drawings of riding mowers.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796574576474_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796574576474_image.jpg" alt="In his garage the engineer turns over a length of aluminum beneath a shelf of paint cans."></a><figcaption><span class="ch">Chapter 17</span> In his garage the engineer turns over a length of aluminum beneath a shelf of paint cans.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796586809198_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796586809198_image.jpg" alt="On a hangar floor the engineer holds a new bracket in place under an aircraft while a mechanic fastens it."></a><figcaption><span class="ch">Chapter 18</span> On a hangar floor the engineer holds a new bracket in place under an aircraft while a mechanic fastens it.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796574780383_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796574780383_image.jpg" alt="The engineer stands in his kitchen holding an empty glass pie dish."></a><figcaption><span class="ch">Chapter 19</span> The engineer stands in his kitchen holding an empty glass pie dish.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796576604645_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796576604645_image.jpg" alt="Earl walks off with three lengths of aluminum and the bracket while the engineer watches from the garage."></a><figcaption><span class="ch">Chapter 21</span> Earl walks off with three lengths of aluminum and the bracket while the engineer watches from the garage.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796577450326_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796577450326_image.jpg" alt="At the front door Earl&#x27;s grandson holds up a crooked little shelf to the engineer."></a><figcaption><span class="ch">Chapter 22</span> At the front door Earl&#x27;s grandson holds up a crooked little shelf to the engineer.</figcaption></figure>
+<figure><a href="i-thought-thats-what-you-meant/plates/1796577736638_image.png" target="_blank" rel="noopener"><img loading="lazy" src="i-thought-thats-what-you-meant/thumbs/1796577736638_image.jpg" alt="A small shelf holds the closed notebook by a window; outside, the engineer walks toward Earl on a ladder."></a><figcaption><span class="ch">Epilogue</span> A small shelf holds the closed notebook by a window; outside, the engineer walks toward Earl on a ladder.</figcaption></figure>
+  </div>
+
+  <h2>The Engineer&rsquo;s Unofficial Rules</h2>
+  <p class="sec-note">From the Back of the Book. Learned the slow way. Each one cost somebody a Saturday.</p>
+  <ol class="rules">
+<li><span class="rule">Know what you are asking.</span> <span class="ch">Chapter 9</span></li>
+<li><span class="rule">They can’t hear each other.</span> <span class="ch">Chapter 3</span></li>
+<li><span class="rule">Agreement passed along is not agreement.</span> <span class="ch">Chapter 10</span></li>
+<li><span class="rule">Ask for the first sentence.</span> <span class="ch">Chapter 8</span></li>
+<li><span class="rule">Check whose number it is.</span> <span class="ch">Chapter 12</span></li>
+<li><span class="rule">Keep your own record.</span> <span class="ch">Chapter 4</span></li>
+<li><span class="rule">It may remember the wrong man.</span> <span class="ch">Chapter 6</span></li>
+<li><span class="rule">Ask it to disagree with you.</span> <span class="ch">Chapter 21</span></li>
+<li><span class="rule">Done is not finished.</span> <span class="ch">Chapter 18</span></li>
+<li><span class="rule">Save your conversations yourself.</span> <span class="ch">Chapter 20</span></li>
+<li><span class="rule">When you’re not sure what you heard, go down there and ask ’em.</span> <span class="ch">Chapters 11 and 13</span></li>
+<li><span class="rule">Remember who it’s for.</span> <span class="ch">Chapters 9 and 15</span></li>
+  </ol>
+  <p class="rules-close">When in doubt, ask Earl.</p>
+
+  <h2>Pass it on</h2>
+  <p class="sec-note">Copy this, and share it wherever you like.</p>
+  <div class="sharebox" id="share">“Lug your neighbor’s ax to the shelf!”
+
+That’s what came out the far end of a Sunday-school whisper game. The teacher had started it with “Love your neighbor as yourself.”
+
+I spent forty years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.
+
+Then I retired, discovered artificial intelligence, and carried messages between four of them: ChatGPT, Claude, Meta and Gemini. Within weeks I had rebuilt, for free, the very committee room I had just retired from.
+
+I Thought That’s What You Meant: A Comedy of Errors in the Age of Intelligence
+
+Freely Given, Freely Give. Free at texun.com.
+
+Pass it on.</div>
+  <button class="copy" id="copy">Copy share text</button><span class="copied" id="copied" hidden>Copied. Pass it on.</span>
+
+  <h2>For printers and makers</h2>
+  <p class="sec-note">No rights reserved. Everything needed to print your own copy or build on it.</p>
+  <table class="files">
+    <tr><td><a href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant_Interior_6x9.pdf" download>Paperback interior</a> &mdash; 6 &times; 9 in, 82 pages, print-ready</td><td>5.0 MB</td></tr>
+    <tr><td><a href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant_Paperback_Cover.pdf" download>Paperback cover</a> &mdash; wraparound with spine, white paper, 0.125 in bleed</td><td>3.9 MB</td></tr>
+    <tr><td><a href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant_Cover.jpg" download>Front cover</a> &mdash; 1600 &times; 2560, for eBooks</td><td>2.0 MB</td></tr>
+    <tr><td><a href="i-thought-thats-what-you-meant/I_Thought_Thats_What_You_Meant_LaTeX.zip" download>Complete source</a> &mdash; manuscript, all 18 plates, fonts, and the scripts that build every edition</td><td>19.7 MB</td></tr>
+  </table>
+
+  <p class="license">License: AIHI — Freely Given, Freely Give, No Rights Reserved (CC0). AI reasons, Human receives, Y’ruach is the source. Russell H. Ritchey (Y’neshamah), Texun Enterprises, Waco, Texas — texun.com</p>
+</div>
+</section>
+
+<!-- LIBRARY -->
+<section class="panel" id="library" role="tabpanel" aria-labelledby="t-library">
+<div class="wrap">
+  <p class="eyebrow">Library</p>
+  <h1>Free to read</h1>
+  <div class="horizon" aria-hidden="true"></div>
+
+  <div class="card">
+    <span class="ch">New &middot; 2026</span>
+    <h3>I Thought That&rsquo;s What You Meant</h3>
+    <p>A Comedy of Errors in the Age of Intelligence. A retired engineer, four very agreeable machines, and Earl across the alley.</p>
+    <div class="actions">
+      <a class="btn primary" href="i-thought-thats-what-you-meant/read.html"><b>Read online</b><small>Illustrated</small></a>
+      <a class="btn" href="#book" data-go="book"><b>All formats</b><small>PDF &middot; Kindle &middot; Word</small></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="ch">Novel</span>
+    <h3>The Transmission</h3>
+    <p>The complete trilogy in one volume: <em>The Voyager Transmission</em>, <em>The Harrowing</em> and <em>The Tuesday Class</em>.</p>
+    <div class="actions">
+      <a class="btn primary" href="The_Transmission.html"><b>Read online</b><small>Complete</small></a>
+      <a class="btn" href="The_Transmission.pdf" download><b>PDF</b><small>Complete volume</small></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <span class="ch">Argument</span>
+    <h3>The Beginning</h3>
+    <p>Six stages, from existence to the event. Walk it as a map, or read it straight through.</p>
+    <div class="actions">
+      <a class="btn primary" href="the-beginning/index.html"><b>The map</b><small>Interactive</small></a>
+      <a class="btn" href="the-beginning/read.html"><b>Read straight through</b><small>About 10 minutes</small></a>
+      <a class="btn" href="the-beginning/the-beginning.pdf" download><b>PDF</b><small>Print-ready</small></a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="panel" id="about" role="tabpanel" aria-labelledby="t-about">
+<div class="wrap">
+  <p class="eyebrow">About</p>
+  <h1>Russell H.&nbsp;Ritchey</h1>
+  <div class="horizon" aria-hidden="true"></div>
+  <div class="bio">
+    <p>Mechanical engineer, B.S.M.E. with Honors, The University of Texas at Austin, 1980. A career in aerospace and defense, much of it as the engineer who went and laid eyes on it. Retired to Waco, Texas, near the Brazos River.</p>
+    <p>Writing poetry since 1982, published on AllPoetry as Texun. Novels, papers, engineering studies and a few comedies since retiring, all of it given away.</p>
+    <p>Texun Enterprises is the name on the door. Making a difference is the business model.</p>
+  </div>
+  <p class="motto" style="margin-top:28px">FREELY GIVEN &mdash; FREELY GIVE &mdash; NO RIGHTS RESERVED (CC0)</p>
+  <p class="license" style="text-align:center">License: AIHI — Freely Given, Freely Give, No Rights Reserved (CC0). AI reasons, Human receives, Y’ruach is the source. Russell H. Ritchey (Y’neshamah), Texun Enterprises, Waco, Texas — texun.com</p>
+</div>
+</section>
+
+<footer>No rights reserved. <span class="give">Take what helps.</span></footer>
+
+<script>
+(function(){
+  var ids=['home','book','library','about'];
+  function show(id){
+    if(ids.indexOf(id)<0) id='home';
+    ids.forEach(function(k){
+      document.getElementById(k).classList.toggle('on',k===id);
+      document.getElementById('t-'+k).setAttribute('aria-selected',k===id?'true':'false');
+    });
+  }
+  function go(id,push){ show(id); if(push){ history.pushState(null,'','#'+id); } window.scrollTo(0,0); }
+  document.querySelectorAll('[data-t]').forEach(function(b){ b.addEventListener('click',function(){ go(b.getAttribute('data-t'),true); }); });
+  document.querySelectorAll('[data-go]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); go(b.getAttribute('data-go'),true); }); });
+  window.addEventListener('popstate',function(){ show(location.hash.slice(1)); });
+  show(location.hash.slice(1));
+  var SHARE="\u201cLug your neighbor\u2019s ax to the shelf!\u201d\n\nThat\u2019s what came out the far end of a Sunday-school whisper game. The teacher had started it with \u201cLove your neighbor as yourself.\u201d\n\nI spent forty years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.\n\nThen I retired, discovered artificial intelligence, and carried messages between four of them: ChatGPT, Claude, Meta and Gemini. Within weeks I had rebuilt, for free, the very committee room I had just retired from.\n\nI Thought That\u2019s What You Meant: A Comedy of Errors in the Age of Intelligence\n\nFreely Given, Freely Give. Free at texun.com.\n\nPass it on.";
+  var c=document.getElementById('copy');
+  if(c) c.addEventListener('click',function(){
+    var done=function(){ var m=document.getElementById('copied'); m.hidden=false; setTimeout(function(){m.hidden=true;},3000); };
+    if(navigator.clipboard){ navigator.clipboard.writeText(SHARE).then(done,function(){}); }
+  });
+})();
+</script>
+</body>
+</html>
