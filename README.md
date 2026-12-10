@@ -7,9 +7,13 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 
 ```
 /
-├── index.html                    Main site — tabs: Home, ★ New Book, Library, About
-│                                 (deep links: #home, #book, #library, #about)
-├── assets/                       favicon.png, texun-marque.png, texun-plaque.png
+├── index.html                    Main site — tabs: Who I Am, My Work, ★ New Book, Find Me
+│                                 (deep links: #who, #library, #book, #find;
+│                                  old #home and #about open Who I Am)
+├── assets/                       favicon.png, texun-marque.png, texun-plaque.png,
+│                                 texun-buckle-front.png (company mark),
+│                                 texun-belt-buckle.png, texun-enterprises-oval.png,
+│                                 100puretexun.gif, 1796923250762_image.png (blue seal)
 ├── style.css                     Styles used by older pages
 ├── README.md · CNAME · LICENSE
 ├── The_Transmission.html         The Transmission — read online
