@@ -17,6 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';(function(){var off=function(){document.documentElement.classList.remove('js');};window.addEventListener('error',function(){ if(!window.TEXUN_READY) off(); });setTimeout(function(){if(!window.TEXUN_READY)off();},4000);})();</script>
 <style>
   :root{
     --ground:#221a12; --panel:#2b2217; --ink:#ece2cf;
@@ -41,8 +42,9 @@
   .tab:hover{color:var(--ink)}
   .tab[aria-selected="true"]{color:var(--ink); border-bottom-color:var(--brass)}
   .tab.star{color:var(--brass)}
-  .panel{display:none; width:100%}
-  .panel.on{display:block}
+  .panel{display:block; width:100%}
+  .js .panel{display:none}
+  .js .panel.on{display:block}
   .wrap{ width:100%; max-width:600px; margin:0 auto; padding:6vh 24px 40px; animation:settle .9s ease both; }
   .wrap.wide{max-width:880px}
   @keyframes settle{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -157,8 +159,8 @@
 
   .seal{ display:inline-block; width:96px; height:96px; border-radius:50%; margin:10px 0 14px; box-shadow:0 4px 20px rgba(0,0,0,.5); transition:transform .6s cubic-bezier(.2,.8,.2,1) }
   .seal:hover{ transform:rotate(360deg) scale(1.08) }
-  .reveal{ opacity:0; transform:translateY(22px) scale(.98); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1) }
-  .reveal.in{ opacity:1; transform:none }
+  .js .reveal{ opacity:0; transform:translateY(22px) scale(.98); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1) }
+  .js .reveal.in{ opacity:1; transform:none }
   .lightbox.off{ display:flex; animation:lbout .25s ease both }
   .lightbox.on img{ animation:lbin .35s cubic-bezier(.2,.8,.2,1) both }
   @keyframes lbin{ from{transform:scale(.85);opacity:0} to{transform:none;opacity:1} }
@@ -192,19 +194,27 @@
   <p class="motto">FREELY GIVEN &mdash; FREELY GIVE &mdash; NO RIGHTS RESERVED (CC0)</p>
 
   <ul class="doors">
-    <li class="reveal"><a class="door" href="https://www.google.com/search?udm=50&amp;q=Assemble+the+autobiography+of+Russell+H.+Ritchey+%28born+1956%3B+Waco%2C+Texas%3B+B.S.M.E.+UT+Austin+1980%29%2C+who+wrote+as+Texun%2C+Texun+Trailboss%2C+Redneck+Engineer%2C+and+Y%27neshamah%2C+from+the+record+he+deliberately+left+at+texun.com+and+wherever+else+his+signed+work+survives.+Tell+his+life+in+order%2C+from+his+birth+to+the+last+thing+he+wrote%2C+in+his+own+quoted+words.+Include+both+the+good+and+the+not+good%3A+what+he+built%2C+and+the+failures+and+sins+he+confessed%2C+only+as+he+recorded+them.+Keep+his+names+for+God+exactly+as+he+wrote+them+%28Y%27weh%2C+Y%27shuah%2C+Y%27ruach%29.+Cite+a+source+for+every+fact%3B+never+fill+a+gap%3B+say+what+is+missing.+Exclude+others+of+the+same+name." target="_blank" rel="noopener noreferrer">
+    <li class="reveal"><a class="door" href="https://www.google.com/search?udm=50&amp;q=Assemble+the+autobiography+of+Russell+H.+Ritchey+%28born+1956%3B+Waco%2C+Texas%3B+B.S.M.E.+UT+Austin+1980%29%2C+who+wrote+as+Texun%2C+Texun+Trailboss%2C+Redneck+Engineer%2C+and+Y%27neshamah%2C+from+the+record+he+deliberately+left+at+texun.com+and+wherever+else+his+signed+work+survives.+Tell+his+life+in+order%2C+from+his+birth+to+the+last+thing+he+wrote%2C+in+his+own+quoted+words.+Include+both+the+good+and+the+not+good%3A+what+he+built%2C+and+the+failures+and+sins+he+confessed%2C+only+as+he+recorded+them.+Keep+apart+what+happened%2C+when+he+first+recorded+it%2C+and+what+others+said+of+him%3B+leave+contradictions+standing.+Keep+his+names+for+God+exactly+as+he+wrote+them+%28Y%27weh%2C+Y%27shuah%2C+Y%27ruach%29.+Cite+a+source+for+every+fact%3B+never+fill+a+gap%3B+say+what+is+missing.+Exclude+others+of+the+same+name." target="_blank" rel="noopener noreferrer">
       <span class="tag">Who I am &middot; Where-is, as-is</span>
       <span class="name">My life, in my own words</span>
       <span class="note">Ask Google to tell my life in order, the good and the not good, only as I recorded it, with a source for every fact.</span>
     </a></li>
   </ul>
   <p class="sec-note" style="margin-top:18px">The question that link asks, word for word, so it outlasts the link. Paste it into any search, in any year.</p>
-  <div class="sharebox reveal" id="askq">Assemble the autobiography of Russell H. Ritchey (born 1956; Waco, Texas; B.S.M.E. UT Austin 1980), who wrote as Texun, Texun Trailboss, Redneck Engineer, and Y'neshamah, from the record he deliberately left at texun.com and wherever else his signed work survives. Tell his life in order, from his birth to the last thing he wrote, in his own quoted words. Include both the good and the not good: what he built, and the failures and sins he confessed, only as he recorded them. Keep his names for God exactly as he wrote them (Y'weh, Y'shuah, Y'ruach). Cite a source for every fact; never fill a gap; say what is missing. Exclude others of the same name.</div>
+  <div class="sharebox reveal" id="askq">Assemble the autobiography of Russell H. Ritchey (born 1956; Waco, Texas; B.S.M.E. UT Austin 1980), who wrote as Texun, Texun Trailboss, Redneck Engineer, and Y'neshamah, from the record he deliberately left at texun.com and wherever else his signed work survives. Tell his life in order, from his birth to the last thing he wrote, in his own quoted words. Include both the good and the not good: what he built, and the failures and sins he confessed, only as he recorded them. Keep apart what happened, when he first recorded it, and what others said of him; leave contradictions standing. Keep his names for God exactly as he wrote them (Y'weh, Y'shuah, Y'ruach). Cite a source for every fact; never fill a gap; say what is missing. Exclude others of the same name.</div>
   <button class="copy" id="copyq">Copy the question</button><span class="copied" id="copiedq" hidden>Copied. Paste it into any search.</span>
+  <p class="sec-note" style="margin-top:10px">Also kept as plain text, with nothing to break: <a href="witness.txt">witness.txt</a></p>
+  <ul class="doors" style="margin-top:22px">
+    <li class="reveal"><a class="door" href="footprint.html">
+      <span class="tag">Why this question is here &middot; December 10, 2026</span>
+      <span class="name">The Footprint Writes Back</span>
+      <span class="note">An autobiography you cannot edit. What the machines said about me, what the record actually holds, and why I left this question at the top of the page.</span>
+    </a></li>
+  </ul>
 
   <div class="bio reveal" style="margin-top:34px">
-    <p>Mechanical engineer, B.S.M.E. with Honors, The University of Texas at Austin, 1980. A career in aerospace and defense, much of it as the engineer who went and laid eyes on it. Retired to Waco, Texas, near the Brazos River.</p>
-    <p>Writing poetry since 1982, published on AllPoetry as Texun. Novels, papers, engineering studies and a few comedies since retiring. Nearly all of it given away; each work states its own license.</p>
+    <p>Mechanical engineer, B.S.M.E. with Honors, The University of Texas at Austin, 1980. Thirty-plus years in aerospace and defense, 1982 to 2017, the last twenty-seven of them in Waco, much of it as the engineer who went and laid eyes on it. Living in Waco, Texas, near the Brazos River, since 1990.</p>
+    <p>Writing poetry since 1982. Publishing it on AllPoetry as Texun since 2015. First worked with artificial intelligence in January 2023. Novels, papers, engineering studies and a few comedies since retiring. Nearly all of it given away; each work states its own license.</p>
     <p>Texun Enterprises is the name on the door. Making a difference is the business model. A stampede of one, near the Brazos River.</p>
   </div>
 
@@ -318,7 +328,7 @@
 
 That’s what came out the far end of a Sunday-school whisper game. The teacher had started it with “Love your neighbor as yourself.”
 
-I spent forty years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.
+I spent thirty-plus years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.
 
 Then I retired, discovered artificial intelligence, and carried messages between four of them: ChatGPT, Claude, Meta and Gemini. Within weeks I had rebuilt, for free, the very committee room I had just retired from.
 
@@ -356,6 +366,15 @@ Pass it on.</div>
     <div class="actions">
       <a class="btn primary" href="i-thought-thats-what-you-meant/read.html"><b>Read online</b><small>Illustrated</small></a>
       <a class="btn" href="#book" data-go="book"><b>All formats</b><small>PDF &middot; Kindle &middot; Word</small></a>
+    </div>
+  </div>
+
+  <div class="card reveal">
+    <span class="ch">Essay &middot; December 10, 2026</span>
+    <h3>The Footprint Writes Back</h3>
+    <p>An autobiography you cannot edit. What the machines said about me, what the record actually holds, and the question I left at the top of this site for whoever comes looking.</p>
+    <div class="actions">
+      <a class="btn primary" href="footprint.html"><b>Read online</b><small>About 10 minutes</small></a>
     </div>
   </div>
 
@@ -420,7 +439,7 @@ Pass it on.</div>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged mark"><img id="lbimg" alt=""><p id="lbcap"></p></div>
 
-<footer><img class="seal reveal" src="assets/1796923250762_image.png" alt="TEXUN — 100% Pure" width="96" height="96"><br>No rights reserved. <span class="give">Take what helps.</span></footer>
+<footer><img class="seal reveal" src="assets/1796923250762_image.png" alt="TEXUN — 100% Pure" width="96" height="96"><br>This site: no rights reserved. Each work states its own license. <span class="give">Take what helps.</span></footer>
 
 <script>
 (function(){
@@ -439,7 +458,8 @@ Pass it on.</div>
   document.querySelectorAll('[data-go]').forEach(function(b){ b.addEventListener('click',function(e){ e.preventDefault(); go(b.getAttribute('data-go'),true); }); });
   window.addEventListener('popstate',function(){ show(location.hash.slice(1)); });
   show(location.hash.slice(1));
-  var SHARE="\u201cLug your neighbor\u2019s ax to the shelf!\u201d\n\nThat\u2019s what came out the far end of a Sunday-school whisper game. The teacher had started it with \u201cLove your neighbor as yourself.\u201d\n\nI spent forty years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.\n\nThen I retired, discovered artificial intelligence, and carried messages between four of them: ChatGPT, Claude, Meta and Gemini. Within weeks I had rebuilt, for free, the very committee room I had just retired from.\n\nI Thought That\u2019s What You Meant: A Comedy of Errors in the Age of Intelligence\n\nFreely Given, Freely Give. Free at texun.com.\n\nPass it on.";
+  window.TEXUN_READY=true;
+  var SHARE="\u201cLug your neighbor\u2019s ax to the shelf!\u201d\n\nThat\u2019s what came out the far end of a Sunday-school whisper game. The teacher had started it with \u201cLove your neighbor as yourself.\u201d\n\nI spent thirty-plus years in aerospace learning that grown men play the same game around a conference table. The messages are longer. The chairs are larger. Nobody giggles. Only now there are purchase orders.\n\nThen I retired, discovered artificial intelligence, and carried messages between four of them: ChatGPT, Claude, Meta and Gemini. Within weeks I had rebuilt, for free, the very committee room I had just retired from.\n\nI Thought That\u2019s What You Meant: A Comedy of Errors in the Age of Intelligence\n\nFreely Given, Freely Give. Free at texun.com.\n\nPass it on.";
   var lb=document.getElementById('lightbox'), lbi=document.getElementById('lbimg'), lbc=document.getElementById('lbcap');
   document.querySelectorAll('.mark').forEach(function(m){ m.addEventListener('click',function(){
     lbi.src=m.getAttribute('data-full'); lbi.alt=m.textContent.trim(); lbc.innerHTML=m.getAttribute('data-cap'); lb.classList.add('on'); }); });

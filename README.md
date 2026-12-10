@@ -16,6 +16,8 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 │                                 100puretexun.gif, 1796923250762_image.png (blue seal)
 ├── style.css                     Styles used by older pages
 ├── README.md · CNAME · LICENSE
+├── witness.txt                   The autobiography question as plain text
+├── footprint.html                The Footprint Writes Back (essay, Dec 10, 2026)
 ├── The_Transmission.html         The Transmission — read online
 ├── The_Transmission.pdf          The Transmission — PDF
 ├── i-thought-thats-what-you-meant/
@@ -43,7 +45,7 @@ Not linked from the site, kept only for the record: The_Voyager_Transmission.doc
 
 **Flowchart view** (`the-beginning/index.html`): Dark background. Click any node to open an inline panel with the core logic for that stop. Each panel has a "read full stage →" button that switches to the prose reader. The Give Forward node (gold, at the bottom) opens a panel with share copy, straight-through read link, and PDF download.
 
-**Prose reader** (embedded in `index.html`): Six stages in sequence — Existence, Ground, Taxonomy, Empirical Test, Witness, R ≡ G ≡ L. Final stage ends with the equation, Selah, and a "give it forward →" button to `read.html`.
+**Prose reader** (embedded in `the-beginning/index.html`): Six stages in sequence — Existence, Ground, Taxonomy, Empirical Test, Witness, R ≡ G ≡ L. Final stage ends with the equation, Selah, and a "give it forward →" button to `read.html`.
 
 **Straight-through read** (`read.html`): All six stages continuous, no interaction required. Ends with Selah, the Give Forward block (share copy + PDF download), and the texun.com URL.
 
@@ -61,14 +63,13 @@ Not linked from the site, kept only for the record: The_Voyager_Transmission.doc
 
 ## Adding content
 
-**New Reveal entries:** Add another `.reveal-entry` block in `index.html` inside `#tab-reveal`, following the pattern of The Beginning entry.
+**A new book or essay:** add a `.card` block inside the `#library` section of `index.html` (the My Work tab), following the existing cards. Put a single-page work in the main folder (like `footprint.html`); put a larger work in its own folder (like `i-thought-thats-what-you-meant/`).
 
-**New subdirectories:** Copy the `the-beginning/` folder structure. Update the breadcrumb nav and link from `index.html`.
+**A new mark or image:** put the file in `assets/` and add an `<li class="reveal"><button class="mark" …>` entry to the marks list in the `#find` section (the Find Me tab).
 
-**Art / Doodles:** Replace the `.placeholder-note` blocks in those tabs with `<img>` tags pointing to images in an `/assets/images/` folder.
+**The autobiography question:** it appears in four places that must stay word for word identical: the box in the `#who` section of `index.html`, the Google link just above that box, `witness.txt`, and `footprint.html`.
 
 ## License
 
 Freely Given — Freely Give — No Rights Reserved  
 Russell H. Ritchey · texun.com
-Deploy test July 4
