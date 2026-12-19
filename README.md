@@ -18,6 +18,17 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 ├── README.md · CNAME · LICENSE
 ├── witness.txt                   The autobiography question as plain text
 ├── footprint.html                The Footprint Writes Back (essay, Dec 10, 2026)
+├── bread-to-share.html           Bread to Share (guide, Dec 19, 2026) — read online
+├── bread-to-share.txt            Bread to Share — plain text
+├── Bread to Share.md             Bread to Share — master source
+├── Bread to Share.epub           Bread to Share — Kindle / EPUB
+├── Bread to Share - Paperback Interior.pdf   6 x 9, 30 pages
+├── Bread to Share - Paperback Cover.pdf      Wraparound cover, white paper
+├── Bread to Share - eBook Cover.jpg          1600 x 2560
+├── Bread-To-Share-Checklist.md   Checklist, with the two AI questions
+├── Bread-To-Share-Checklist.pdf  Checklist, printable (letter)
+├── Bread-to-Share-Cycle.png      The cycle picture
+├── Bread-to-Share-Cover-Wide.png Link-preview image (1920 x 1080)
 ├── The_Transmission.html         The Transmission — read online
 ├── The_Transmission.pdf          The Transmission — PDF
 ├── i-thought-thats-what-you-meant/
