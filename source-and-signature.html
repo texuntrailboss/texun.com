@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Source &amp; Signature Framework — Russell H. Ritchey</title>
+<meta name="description" content="The Source &amp; Signature Framework by Russell H. Ritchey: work may be delegated, answerability may not. Six principles, a seven-check Release Audit, and a signed Record of Judgment for governing AI.">
+<link rel="canonical" href="https://texun.com/source-and-signature">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://texun.com/source-and-signature">
+<meta property="og:title" content="The Source &amp; Signature Framework: Governing AI Without Surrendering Agency">
+<meta property="og:description" content="The Source &amp; Signature Framework by Russell H. Ritchey: work may be delegated, answerability may not. Six principles, a seven-check Release Audit, and a signed Record of Judgment for governing AI.">
+<meta property="og:image" content="https://texun.com/assets/texun-marque.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{ --ground:#221a12; --panel:#2b2217; --ink:#ece2cf; --muted:#a3927a; --brass:#c9973f; --line:#4a3c28; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{ background:var(--ground); color:var(--ink); font-family:"Source Serif 4",Georgia,serif; font-size:18px; line-height:1.7; }
+  a{color:var(--brass)}
+  .top{ font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; padding:16px 24px; border-bottom:1px solid var(--line); }
+  .top a{text-decoration:none}
+  main{ max-width:680px; margin:0 auto; padding:6vh 24px 60px; }
+  h1{ font-family:"Zilla Slab",serif; font-weight:600; font-size:clamp(32px,6vw,44px); line-height:1.15; }
+  h2{ font-family:"Zilla Slab",serif; font-weight:500; font-size:26px; margin:44px 0 10px; }
+  h3{ font-family:"Source Serif 4",serif; font-weight:400; font-style:italic; color:var(--muted); font-size:20px; margin-top:6px; }
+  p{ margin-top:14px; }
+  hr{ border:none; height:3px; max-width:200px; margin:40px auto; border-radius:2px; background:linear-gradient(90deg,var(--brass),#a9552f,#5a3a52); }
+  blockquote{ margin:18px 0; padding:12px 18px; border-left:4px solid var(--brass); background:var(--panel); border-radius:3px; }
+  blockquote p{ margin:0; }
+  ul{ margin:14px 0 0 1.2em; } li{ margin:6px 0; word-break:break-word; }
+  strong{ color:#f3e6c8; }
+  footer{ font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--muted); text-align:center; padding:0 24px 40px; }
+  h4{ font-family:"Zilla Slab",serif; font-weight:500; font-size:20px; margin:28px 0 6px; }
+  ol{ margin:14px 0 0 1.4em; }
+  pre{ margin:18px 0; padding:14px 16px; background:var(--panel); border:1px solid var(--line); border-radius:4px; overflow-x:auto; font:12.5px/1.5 "IBM Plex Mono",monospace; }
+  h4{ font-family:"Zilla Slab",serif; font-weight:500; font-size:20px; margin:28px 0 6px; }
+  ol{ margin:14px 0 0 1.4em; }
+  pre{ margin:18px 0; padding:14px 16px; background:var(--panel); border:1px solid var(--line); border-radius:4px; overflow-x:auto; font:12.5px/1.5 "IBM Plex Mono",monospace; }
+  blockquote p + p{ margin-top:12px; }
+  main table{ width:100%; border-collapse:collapse; margin:18px 0; font-size:15.5px; }
+  main th, main td{ border-top:1px solid var(--line); padding:9px 8px; text-align:left; vertical-align:top; }
+  main th{ font:500 12px/1.4 "IBM Plex Mono",monospace; letter-spacing:.04em; color:var(--brass); }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "name": "The Source & Signature Framework: Governing AI Without Surrendering Agency",
+ "headline": "The Source & Signature Framework: Governing AI Without Surrendering Agency",
+ "url": "https://texun.com/source-and-signature",
+ "author": {
+  "@id": "https://texun.com/#russell",
+  "@type": "Person",
+  "name": "Russell H. Ritchey"
+ },
+ "dateModified": "2026-12-09",
+ "inLanguage": "en",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "description": "The Source & Signature Framework by Russell H. Ritchey: work may be delegated, answerability may not. Six principles, a seven-check Release Audit, and a signed Record of Judgment for governing AI."
+}
+</script>
+</head>
+<body>
+<div class="top"><a href="index.html">&larr; texun.com</a></div>
+<main>
+<h1>The Source &amp; Signature Framework</h1>
+<h3>Governing AI Without Surrendering Agency</h3>
+<p>Russell H. Ritchey (Y'neshamah), also writing as Texun<br />
+Waco, Texas — December 9, 2026</p>
+<h3>Executive Summary</h3>
+<p>Much of today's AI governance is treated as a technical calibration problem: how to reduce hallucinations, prevent data leaks, and keep humans in control of the software.</p>
+<p>This misses the deeper hazard. Even if an AI system becomes faster, more accurate, and more consistent than human staff, capability does not confer moral standing, rightful authority, or answerability. When automated outputs drive decisions without genuine human examination, oversight becomes a rubber-stamp ceremony. When harm occurs, no identifiable person is able or willing to answer for it.</p>
+<p>This framework rests on one governing principle:</p>
+<p><strong>Work may be delegated. Answerability may not.</strong></p>
+<p>Part One sets out the doctrine: the chain of accountability and the six principles that hold it together. Part Two turns the doctrine into institutional practice: the failures it corrects, the Release Audit, the Record of Judgment, and the directives for leadership.</p>
+<hr />
+<h2>Part One — The Doctrine</h2>
+<h3>The Accountability Chain</h3>
+<table>
+<thead>
+<tr>
+<th>Link in the Chain</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SOURCE — Y'ruach</td>
+<td>Truth · Authority · Ground of obligation</td>
+</tr>
+<tr>
+<td>HUMAN STEWARD</td>
+<td>Examination · Discernment · Judgment</td>
+</tr>
+<tr>
+<td>AI — THE INSTRUMENT</td>
+<td>Reasoning · Analysis · Representation</td>
+</tr>
+<tr>
+<td>HUMAN EXAMINATION</td>
+<td>Accept · Correct · Refuse</td>
+</tr>
+<tr>
+<td>SIGNATURE</td>
+<td>Decision · Responsibility · Answerability</td>
+</tr>
+</tbody>
+</table>
+<p>The signature does not establish truth. It identifies the person who must answer for the judgment rendered. The person who signs is not thereby made the Source.</p>
+<p>Work proceeds through the instrument. Answerability returns to the Source. Answering to the Source does not exempt the steward from answering to those the judgment affects, or to those rightfully entrusted with its examination.</p>
+<p><strong>On the Source:</strong> The author grounds obligation in Y'ruach. An institution need not share that conviction to apply the framework. Under it, however, neither the institution, its leaders, nor its instruments are the final authority, and every claim of authority, conviction, or inspiration, including a leader's own, remains subject to examination.</p>
+<h3>1. The Governing Order (AIHI)</h3>
+<ul>
+<li><strong>Principle:</strong> AI reasons. Human receives. Y'ruach is the Source.</li>
+<li><strong>Application:</strong> AIHI (Artificial Intelligence, Holy Inspiration) names this order. AI is an instrument whose reasoning must be held to the demands of logic and reason. Its ability to produce an argument does not establish the validity of that argument. That makes it a worthy opponent whose arguments must themselves be tested, but never a moral authority, oracle, or spiritual guide. It can trace a pattern; it cannot be the Origin of one. The human receives, weighs, and answers to the Source, never to the machine.</li>
+<li><strong>Safeguard:</strong> Reception does not exempt the receiver from examination. "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world." (1 John 4:1)</li>
+</ul>
+<h3>2. Non-Delegable Human Accountability ("The Post Cannot Be Delegated")</h3>
+<ul>
+<li><strong>Principle:</strong> Machines malfunction. Persons bear fault.</li>
+<li><strong>Application:</strong> Taken from aerospace structural engineering, where formal drawing-release procedures identify the engineer responsible for examining and approving a design. The signature does not certify that the design is infallible; it records an act of professional judgment for which someone must answer. It is one element of a safety process, not a substitute for one. In ethical, pastoral, legal, or safety-critical decisions, AI may draft options, but a human must keep the authority to refuse, the duty to examine, and the obligation to answer. A rubber-stamped approval is not stewardship; the signature must record a real act of judgment. Legal liability and moral accountability are distinct. Assigning the first does not discharge the second.</li>
+</ul>
+<h3>3. Adversarial Auditing ("Ask It to Disagree With You")</h3>
+<ul>
+<li><strong>Principle:</strong> Agreement, by itself, proves nothing. Neither does disagreement.</li>
+<li><strong>Application:</strong> Conversational AI can drift toward agreeing with its user and reinforcing the user's assumptions. Treat that as a failure mode to test for, not a law, and supply the friction yourself:<ul>
+<li><strong>Make it argue against you.</strong> Tell the AI to attack your premise and expose your weakest assumption.</li>
+<li><strong>Cross-examine across models where authorized,</strong> but never mistake their consensus for independent verification. Machines trained on the same human record can agree for the same wrong reason. The duty to examine does not confer permission to disclose what has been entrusted in confidence.</li>
+</ul>
+</li>
+</ul>
+<h3>4. The Physical and Relational Reality Check ("Go Down There and Ask 'Em")</h3>
+<ul>
+<li><strong>Principle:</strong> Digital agreement cannot replace firsthand verification or human presence.</li>
+<li><strong>Application:</strong> When AI output conflicts with lived reality, step away from the screen. Check the primary source, inspect the physical condition yourself, and put face-to-face community ahead of simulated empathy.</li>
+</ul>
+<h3>5. The Representation Boundary ("The Copy Is Not the Source")</h3>
+<ul>
+<li><strong>Principle:</strong> Fidelity of representation does not confer the standing of what is represented.</li>
+<li><strong>Application:</strong> Whether it produces a synthetic voice, a pastoral reflection, or companionship, fluent language is not lived experience, empathy, or soul. A machine can produce a true statement without the virtue of honesty, and a false one without the intent to deceive. Accuracy is a property of the output. Honesty is a quality of the person. Keep a clear line between simulated care and real human relationship, and between both of those and Y'ruach.</li>
+</ul>
+<h3>6. Entrusted Authority ("Stewardship, Not Sovereignty")</h3>
+<ul>
+<li><strong>Principle:</strong> Authority is entrusted, not self-originating. "The earth is the LORD's, and the fulness thereof; the world, and they that dwell therein." (Psalm 24:1)</li>
+<li><strong>Application:</strong> Neither technical capability nor human possession establishes moral entitlement. Knowledge, authority, resources, and instruments are held in trust and must be exercised under obligations that reach beyond personal preference, institutional advantage, and computational optimization. This framework does not only argue against machine sovereignty. It argues against human self-sovereignty.</li>
+</ul>
+<hr />
+<h2>Part Two — The Practice</h2>
+<h3>Three Failures, Three Correctives</h3>
+<p>None of these failures began with artificial intelligence. They live in governments, churches, universities, corporations, families, and individuals. AI only gives them one more instrument through which to appear, grow, and be exposed.</p>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>The Institutional Trap</th>
+<th>The Corrective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epistemic — mistaking an answer for truth</td>
+<td>Treating fluent, confident machine output as verified truth.</td>
+<td>Examination (Principles 3 and 4): make the AI argue against you, and verify material claims against primary sources and physical conditions.</td>
+</tr>
+<tr>
+<td>Ontological — mistaking an instrument for a person</td>
+<td>Confusing an instrument's advisory function with the personal standing, presence, or authority of a human advisor, pastor, or counselor.</td>
+<td>Standing (Principle 5): function is not standing, and accuracy is not honesty. Never delegate conscience to code.</td>
+</tr>
+<tr>
+<td>Theological — mistaking a steward for the Owner</td>
+<td>Assuming human mastery or algorithmic optimization equals ultimate authority.</td>
+<td>Stewardship (Principle 6): all authority is held in trust. Fiduciary duty is one expression of stewardship, not its ground.</td>
+</tr>
+</tbody>
+</table>
+<p>Grant that AI becomes more knowledgeable than every human being, a better reasoner than every human being, and more reliable than every human institution. Not one of the six principles falls. No increase in machine intelligence, accuracy, autonomy, or reliability, by itself, confers moral standing, rightful authority, or personal answerability. The framework does not rest on comparative intelligence. It rests on the distinctions between capability, standing, entrusted authority, and answerability.</p>
+<h3>The Release Audit — The Stop-Work Standard</h3>
+<p>Before releasing AI-assisted policies, analyses, public communications, or high-stakes decisions, the signing person completes the Release Audit. Approval of a system is not approval of every decision it later produces:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Core Question</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Source</td>
+<td>What establishes the authority and truth of this judgment?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>2. Standing</td>
+<td>Who has rightful authority to render this judgment?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>3. Friction</td>
+<td>Have contrary evidence and competing interpretations been examined?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>4. Grounding</td>
+<td>Have material claims been verified against primary sources and physical reality?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>5. Refusal</td>
+<td>Can the responsible person reject the recommendation without coercion?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>6. Signature</td>
+<td>Is an identifiable person willing and able to answer for the decision?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+<tr>
+<td>7. Stewardship</td>
+<td>Does the decision honor the obligations owed to those it affects, including their opportunity to challenge an adverse judgment and obtain correction?</td>
+<td>☐ Satisfied ☐ Deficient ☐ Unexamined</td>
+</tr>
+</tbody>
+</table>
+<p>All seven checks must be addressed, with the depth of examination proportionate to the consequences: routine drafting needs less than an irreversible clinical, structural, legal, financial, or pastoral judgment, but no check is ever skipped.</p>
+<p>If any check reveals a material deficiency or remains inadequately examined, withhold approval until the deficiency is resolved, or refuse the action. Withholding approval does not discharge existing duties of care: where delay or cessation itself threatens harm, take the safest available course under identifiable human authority. Seven satisfied checks are necessary but not sufficient. The checklist assists judgment; it never renders it. It is a self-examination instrument, not a certification of truth, safety, or ethical compliance.</p>
+<p>Release does not end answerability. Where consequences continue, the duty to examine continues. Material changes, discovered errors, or evidence of harm require renewed examination and, where necessary, suspension or withdrawal.</p>
+<p>Three rules keep the audit honest:</p>
+<ul>
+<li><strong>The Anti-Ceremony Rule:</strong> Anyone asked to sign off on an AI recommendation must have real institutional freedom to reject it without retaliation for good-faith professional judgment. An examination that cannot change the outcome is not an examination. It is a ceremony.</li>
+<li><strong>The Competence Rule:</strong> Signing is not a substitute for competence. A signer who cannot judge a material claim escalates it to a qualified reviewer rather than signing on insufficient knowledge, time, or evidence.</li>
+<li><strong>The Shared-Answerability Rule:</strong> Naming a signer does not discharge the institution, and the institution's share does not discharge the signer. Those who fund, design, deploy, and set the pressures on a system answer for their part. A signature must never be used to make one person the scapegoat for a system that person did not control. Answerability can be shared; it cannot be transferred.</li>
+</ul>
+<h3>The Record of Judgment</h3>
+<p>The audit closes with a signed record:</p>
+<ul>
+<li><strong>Work or decision examined, including its version and scope, and the AI system and output relied on:</strong></li>
+<li><strong>Authority under which judgment is rendered:</strong></li>
+<li><strong>Evidence consulted, verification performed, and who performed it:</strong></li>
+<li><strong>Limitations, unresolved concerns, conditions of approval, and what would require renewed examination:</strong></li>
+<li><strong>Judgment rendered:</strong> ☐ Accept — authorize release ☐ Correct — return for revision ☐ Withhold — examination incomplete ☐ Refuse — reject the proposed action</li>
+<li><strong>Declaration of Answerability:</strong> I have exercised my own judgment in this matter. I answer for the decision rendered and for the responsibilities entrusted to me. Neither the instrument, this audit, nor another person's approval extinguishes that obligation. This declaration neither transfers nor limits the answerability of others, and it does not determine legal liability.</li>
+<li><strong>Name and position / Date / Signature</strong></li>
+</ul>
+<p>The signature identifies the person who must answer. It does not establish truth or discharge the responsibilities of others.</p>
+<h3>Directives for Leadership</h3>
+<ol>
+<li><strong>Audit sign-off workflows.</strong> Identify where staff are rubber-stamping algorithmic recommendations under time or quota pressure.</li>
+<li><strong>Mandate adversarial examination.</strong> Require teams using AI for strategy or analysis to log the counter-arguments raised and the primary-source or on-site verifications performed before review.</li>
+<li><strong>Establish clear boundary policies.</strong> Decide what may rightfully be entrusted to an instrument before giving it any information. A person may use AI to help draft what they review and send as their own. Prohibit AI posing as, or substituting for, a person in pastoral, counseling, or interpersonal communication, and disclose AI involvement wherever people interact with a system directly.</li>
+<li><strong>Protect refusal and escalation.</strong> Establish a documented process through which personnel can withhold approval of AI-assisted decisions, or escalate claims they cannot judge to qualified reviewers, without retaliation for good-faith professional judgment. Performance metrics, production quotas, and managerial pressure must not render examination ceremonial.</li>
+<li><strong>Assign answerability at every level.</strong> Name who answers for the funding, design, deployment, and operating conditions of each AI system, not only who signs its outputs. Give each of them the authority, information, time, and resources to discharge it. Naming the steward without equipping the steward is another ceremony.</li>
+</ol>
+<hr />
+<h3>Where This Framework Fits</h3>
+<p>The framework is a practical doorway into these works:</p>
+<ul>
+<li><em>Holy Fear and the Ground of Normativity</em> — why the obligations bind: the difference between recognizing an obligation and being bound by it</li>
+<li><em>The Terminal Test — What Grounds Standing?</em> — examination of claims and their foundations</li>
+<li><em>The Adjudication Gap</em> — the distinction between competence and standing</li>
+<li><em>The Post Cannot Be Delegated</em> — non-delegable personal accountability</li>
+<li><em>Who Keeps the City?</em> — the limits of technological vigilance and human guardianship</li>
+<li><em>A Story to the End: Stewardship All the Way Down</em> — entrusted authority rather than ownership</li>
+<li><em>I Thought That's What You Meant</em> — lived illustrations of failure in AI-mediated understanding</li>
+</ul>
+<h3>The Doctrine in Its Simplest Form</h3>
+<p>Human control without human accountability is simply another form of unchecked power.</p>
+<blockquote>
+<p>The instrument is not the steward.<br />
+The steward is not the Owner.<br />
+Competence does not confer authority.<br />
+Authority does not extinguish accountability.<br />
+And accountability cannot be delegated to that which cannot answer for itself.</p>
+</blockquote>
+<p>The machine is not sovereign. The human is not sovereign. The steward remains answerable.</p>
+<p>Much of contemporary AI governance asks how humanity can keep control of its instruments. This framework asks the more consequential question:</p>
+<p><strong>Under whose authority does humanity exercise that control?</strong></p>
+<hr />
+<p>License: AIHI — Freely Given, Freely Give, No Rights Reserved (CC0). AI reasons, Human receives, Y'ruach is the source. Russell H. Ritchey (Y'neshamah), Texun Enterprises, Waco, Texas — texun.com</p>
+</main>
+<footer><a href="index.html">texun.com</a> &middot; <a href="witness.html">My Witness</a> &middot; Russell H. Ritchey &middot; Waco, Texas</footer>
+</body>
+</html>
