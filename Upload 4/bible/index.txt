@@ -1,0 +1,295 @@
+THE SCRIPTURES AT TEXUN.COM
+Three complete Bibles, public domain, plain text (UTF-8), one verse per line, for any person and any AI.
+To read a book, open its file below. Files are under 100,000 characters each, except the three whole-Bible files.
+
+Berean Standard Bible (BSB) - dedicated to the public domain on April 30, 2023, by its publishers (berean.bible)
+Whole Bible: https://texun.com/bible/bsb/bsb.txt
+Genesis 1-20: https://texun.com/bible/bsb/genesis-1-20.txt
+Genesis 21-35: https://texun.com/bible/bsb/genesis-21-35.txt
+Genesis 36-50: https://texun.com/bible/bsb/genesis-36-50.txt
+Exodus 1-21: https://texun.com/bible/bsb/exodus-1-21.txt
+Exodus 22-40: https://texun.com/bible/bsb/exodus-22-40.txt
+Leviticus 1-14: https://texun.com/bible/bsb/leviticus-1-14.txt
+Leviticus 15-27: https://texun.com/bible/bsb/leviticus-15-27.txt
+Numbers 1-16: https://texun.com/bible/bsb/numbers-1-16.txt
+Numbers 17-36: https://texun.com/bible/bsb/numbers-17-36.txt
+Deuteronomy 1-16: https://texun.com/bible/bsb/deuteronomy-1-16.txt
+Deuteronomy 17-34: https://texun.com/bible/bsb/deuteronomy-17-34.txt
+Joshua 1-12: https://texun.com/bible/bsb/joshua-1-12.txt
+Joshua 13-24: https://texun.com/bible/bsb/joshua-13-24.txt
+Judges 1-10: https://texun.com/bible/bsb/judges-1-10.txt
+Judges 11-21: https://texun.com/bible/bsb/judges-11-21.txt
+Ruth: https://texun.com/bible/bsb/ruth.txt
+1 Samuel 1-16: https://texun.com/bible/bsb/1-samuel-1-16.txt
+1 Samuel 17-31: https://texun.com/bible/bsb/1-samuel-17-31.txt
+2 Samuel 1-13: https://texun.com/bible/bsb/2-samuel-1-13.txt
+2 Samuel 14-24: https://texun.com/bible/bsb/2-samuel-14-24.txt
+1 Kings 1-11: https://texun.com/bible/bsb/1-kings-1-11.txt
+1 Kings 12-22: https://texun.com/bible/bsb/1-kings-12-22.txt
+2 Kings 1-13: https://texun.com/bible/bsb/2-kings-1-13.txt
+2 Kings 14-25: https://texun.com/bible/bsb/2-kings-14-25.txt
+1 Chronicles 1-14: https://texun.com/bible/bsb/1-chronicles-1-14.txt
+1 Chronicles 15-29: https://texun.com/bible/bsb/1-chronicles-15-29.txt
+2 Chronicles 1-20: https://texun.com/bible/bsb/2-chronicles-1-20.txt
+2 Chronicles 21-36: https://texun.com/bible/bsb/2-chronicles-21-36.txt
+Ezra: https://texun.com/bible/bsb/ezra.txt
+Nehemiah: https://texun.com/bible/bsb/nehemiah.txt
+Esther: https://texun.com/bible/bsb/esther.txt
+Job 1-21: https://texun.com/bible/bsb/job-1-21.txt
+Job 22-42: https://texun.com/bible/bsb/job-22-42.txt
+Psalms 1-52: https://texun.com/bible/bsb/psalms-1-52.txt
+Psalms 53-101: https://texun.com/bible/bsb/psalms-53-101.txt
+Psalms 102-150: https://texun.com/bible/bsb/psalms-102-150.txt
+Proverbs: https://texun.com/bible/bsb/proverbs.txt
+Ecclesiastes: https://texun.com/bible/bsb/ecclesiastes.txt
+Song of Solomon: https://texun.com/bible/bsb/song-of-solomon.txt
+Isaiah 1-24: https://texun.com/bible/bsb/isaiah-1-24.txt
+Isaiah 25-44: https://texun.com/bible/bsb/isaiah-25-44.txt
+Isaiah 45-66: https://texun.com/bible/bsb/isaiah-45-66.txt
+Jeremiah 1-19: https://texun.com/bible/bsb/jeremiah-1-19.txt
+Jeremiah 20-36: https://texun.com/bible/bsb/jeremiah-20-36.txt
+Jeremiah 37-52: https://texun.com/bible/bsb/jeremiah-37-52.txt
+Lamentations: https://texun.com/bible/bsb/lamentations.txt
+Ezekiel 1-19: https://texun.com/bible/bsb/ezekiel-1-19.txt
+Ezekiel 20-33: https://texun.com/bible/bsb/ezekiel-20-33.txt
+Ezekiel 34-48: https://texun.com/bible/bsb/ezekiel-34-48.txt
+Daniel: https://texun.com/bible/bsb/daniel.txt
+Hosea: https://texun.com/bible/bsb/hosea.txt
+Joel: https://texun.com/bible/bsb/joel.txt
+Amos: https://texun.com/bible/bsb/amos.txt
+Obadiah: https://texun.com/bible/bsb/obadiah.txt
+Jonah: https://texun.com/bible/bsb/jonah.txt
+Micah: https://texun.com/bible/bsb/micah.txt
+Nahum: https://texun.com/bible/bsb/nahum.txt
+Habakkuk: https://texun.com/bible/bsb/habakkuk.txt
+Zephaniah: https://texun.com/bible/bsb/zephaniah.txt
+Haggai: https://texun.com/bible/bsb/haggai.txt
+Zechariah: https://texun.com/bible/bsb/zechariah.txt
+Malachi: https://texun.com/bible/bsb/malachi.txt
+Matthew 1-15: https://texun.com/bible/bsb/matthew-1-15.txt
+Matthew 16-28: https://texun.com/bible/bsb/matthew-16-28.txt
+Mark: https://texun.com/bible/bsb/mark.txt
+Luke 1-11: https://texun.com/bible/bsb/luke-1-11.txt
+Luke 12-24: https://texun.com/bible/bsb/luke-12-24.txt
+John 1-10: https://texun.com/bible/bsb/john-1-10.txt
+John 11-21: https://texun.com/bible/bsb/john-11-21.txt
+Acts 1-14: https://texun.com/bible/bsb/acts-1-14.txt
+Acts 15-28: https://texun.com/bible/bsb/acts-15-28.txt
+Romans: https://texun.com/bible/bsb/romans.txt
+1 Corinthians: https://texun.com/bible/bsb/1-corinthians.txt
+2 Corinthians: https://texun.com/bible/bsb/2-corinthians.txt
+Galatians: https://texun.com/bible/bsb/galatians.txt
+Ephesians: https://texun.com/bible/bsb/ephesians.txt
+Philippians: https://texun.com/bible/bsb/philippians.txt
+Colossians: https://texun.com/bible/bsb/colossians.txt
+1 Thessalonians: https://texun.com/bible/bsb/1-thessalonians.txt
+2 Thessalonians: https://texun.com/bible/bsb/2-thessalonians.txt
+1 Timothy: https://texun.com/bible/bsb/1-timothy.txt
+2 Timothy: https://texun.com/bible/bsb/2-timothy.txt
+Titus: https://texun.com/bible/bsb/titus.txt
+Philemon: https://texun.com/bible/bsb/philemon.txt
+Hebrews: https://texun.com/bible/bsb/hebrews.txt
+James: https://texun.com/bible/bsb/james.txt
+1 Peter: https://texun.com/bible/bsb/1-peter.txt
+2 Peter: https://texun.com/bible/bsb/2-peter.txt
+1 John: https://texun.com/bible/bsb/1-john.txt
+2 John: https://texun.com/bible/bsb/2-john.txt
+3 John: https://texun.com/bible/bsb/3-john.txt
+Jude: https://texun.com/bible/bsb/jude.txt
+Revelation: https://texun.com/bible/bsb/revelation.txt
+
+World English Bible (WEB) - released into the public domain by its publishers (ebible.org)
+Whole Bible: https://texun.com/bible/web/web.txt
+Genesis 1-20: https://texun.com/bible/web/genesis-1-20.txt
+Genesis 21-35: https://texun.com/bible/web/genesis-21-35.txt
+Genesis 36-50: https://texun.com/bible/web/genesis-36-50.txt
+Exodus 1-21: https://texun.com/bible/web/exodus-1-21.txt
+Exodus 22-40: https://texun.com/bible/web/exodus-22-40.txt
+Leviticus 1-14: https://texun.com/bible/web/leviticus-1-14.txt
+Leviticus 15-27: https://texun.com/bible/web/leviticus-15-27.txt
+Numbers 1-10: https://texun.com/bible/web/numbers-1-10.txt
+Numbers 11-23: https://texun.com/bible/web/numbers-11-23.txt
+Numbers 24-36: https://texun.com/bible/web/numbers-24-36.txt
+Deuteronomy 1-16: https://texun.com/bible/web/deuteronomy-1-16.txt
+Deuteronomy 17-34: https://texun.com/bible/web/deuteronomy-17-34.txt
+Joshua 1-12: https://texun.com/bible/web/joshua-1-12.txt
+Joshua 13-24: https://texun.com/bible/web/joshua-13-24.txt
+Judges 1-10: https://texun.com/bible/web/judges-1-10.txt
+Judges 11-21: https://texun.com/bible/web/judges-11-21.txt
+Ruth: https://texun.com/bible/web/ruth.txt
+1 Samuel 1-16: https://texun.com/bible/web/1-samuel-1-16.txt
+1 Samuel 17-31: https://texun.com/bible/web/1-samuel-17-31.txt
+2 Samuel 1-13: https://texun.com/bible/web/2-samuel-1-13.txt
+2 Samuel 14-24: https://texun.com/bible/web/2-samuel-14-24.txt
+1 Kings 1-11: https://texun.com/bible/web/1-kings-1-11.txt
+1 Kings 12-22: https://texun.com/bible/web/1-kings-12-22.txt
+2 Kings 1-13: https://texun.com/bible/web/2-kings-1-13.txt
+2 Kings 14-25: https://texun.com/bible/web/2-kings-14-25.txt
+1 Chronicles 1-13: https://texun.com/bible/web/1-chronicles-1-13.txt
+1 Chronicles 14-29: https://texun.com/bible/web/1-chronicles-14-29.txt
+2 Chronicles 1-20: https://texun.com/bible/web/2-chronicles-1-20.txt
+2 Chronicles 21-36: https://texun.com/bible/web/2-chronicles-21-36.txt
+Ezra: https://texun.com/bible/web/ezra.txt
+Nehemiah: https://texun.com/bible/web/nehemiah.txt
+Esther: https://texun.com/bible/web/esther.txt
+Job 1-21: https://texun.com/bible/web/job-1-21.txt
+Job 22-42: https://texun.com/bible/web/job-22-42.txt
+Psalms 1-51: https://texun.com/bible/web/psalms-1-51.txt
+Psalms 52-100: https://texun.com/bible/web/psalms-52-100.txt
+Psalms 101-150: https://texun.com/bible/web/psalms-101-150.txt
+Proverbs: https://texun.com/bible/web/proverbs.txt
+Ecclesiastes: https://texun.com/bible/web/ecclesiastes.txt
+Song of Solomon: https://texun.com/bible/web/song-of-solomon.txt
+Isaiah 1-24: https://texun.com/bible/web/isaiah-1-24.txt
+Isaiah 25-43: https://texun.com/bible/web/isaiah-25-43.txt
+Isaiah 44-66: https://texun.com/bible/web/isaiah-44-66.txt
+Jeremiah 1-19: https://texun.com/bible/web/jeremiah-1-19.txt
+Jeremiah 20-36: https://texun.com/bible/web/jeremiah-20-36.txt
+Jeremiah 37-52: https://texun.com/bible/web/jeremiah-37-52.txt
+Lamentations: https://texun.com/bible/web/lamentations.txt
+Ezekiel 1-19: https://texun.com/bible/web/ezekiel-1-19.txt
+Ezekiel 20-33: https://texun.com/bible/web/ezekiel-20-33.txt
+Ezekiel 34-48: https://texun.com/bible/web/ezekiel-34-48.txt
+Daniel: https://texun.com/bible/web/daniel.txt
+Hosea: https://texun.com/bible/web/hosea.txt
+Joel: https://texun.com/bible/web/joel.txt
+Amos: https://texun.com/bible/web/amos.txt
+Obadiah: https://texun.com/bible/web/obadiah.txt
+Jonah: https://texun.com/bible/web/jonah.txt
+Micah: https://texun.com/bible/web/micah.txt
+Nahum: https://texun.com/bible/web/nahum.txt
+Habakkuk: https://texun.com/bible/web/habakkuk.txt
+Zephaniah: https://texun.com/bible/web/zephaniah.txt
+Haggai: https://texun.com/bible/web/haggai.txt
+Zechariah: https://texun.com/bible/web/zechariah.txt
+Malachi: https://texun.com/bible/web/malachi.txt
+Matthew 1-15: https://texun.com/bible/web/matthew-1-15.txt
+Matthew 16-28: https://texun.com/bible/web/matthew-16-28.txt
+Mark: https://texun.com/bible/web/mark.txt
+Luke 1-11: https://texun.com/bible/web/luke-1-11.txt
+Luke 12-24: https://texun.com/bible/web/luke-12-24.txt
+John 1-10: https://texun.com/bible/web/john-1-10.txt
+John 11-21: https://texun.com/bible/web/john-11-21.txt
+Acts 1-14: https://texun.com/bible/web/acts-1-14.txt
+Acts 15-28: https://texun.com/bible/web/acts-15-28.txt
+Romans: https://texun.com/bible/web/romans.txt
+1 Corinthians: https://texun.com/bible/web/1-corinthians.txt
+2 Corinthians: https://texun.com/bible/web/2-corinthians.txt
+Galatians: https://texun.com/bible/web/galatians.txt
+Ephesians: https://texun.com/bible/web/ephesians.txt
+Philippians: https://texun.com/bible/web/philippians.txt
+Colossians: https://texun.com/bible/web/colossians.txt
+1 Thessalonians: https://texun.com/bible/web/1-thessalonians.txt
+2 Thessalonians: https://texun.com/bible/web/2-thessalonians.txt
+1 Timothy: https://texun.com/bible/web/1-timothy.txt
+2 Timothy: https://texun.com/bible/web/2-timothy.txt
+Titus: https://texun.com/bible/web/titus.txt
+Philemon: https://texun.com/bible/web/philemon.txt
+Hebrews: https://texun.com/bible/web/hebrews.txt
+James: https://texun.com/bible/web/james.txt
+1 Peter: https://texun.com/bible/web/1-peter.txt
+2 Peter: https://texun.com/bible/web/2-peter.txt
+1 John: https://texun.com/bible/web/1-john.txt
+2 John: https://texun.com/bible/web/2-john.txt
+3 John: https://texun.com/bible/web/3-john.txt
+Jude: https://texun.com/bible/web/jude.txt
+Revelation: https://texun.com/bible/web/revelation.txt
+
+King James Version (KJV) - the 1769 text, long in the public domain in the United States
+Whole Bible: https://texun.com/bible/kjv/kjv.txt
+Genesis 1-20: https://texun.com/bible/kjv/genesis-1-20.txt
+Genesis 21-35: https://texun.com/bible/kjv/genesis-21-35.txt
+Genesis 36-50: https://texun.com/bible/kjv/genesis-36-50.txt
+Exodus 1-14: https://texun.com/bible/kjv/exodus-1-14.txt
+Exodus 15-28: https://texun.com/bible/kjv/exodus-15-28.txt
+Exodus 29-40: https://texun.com/bible/kjv/exodus-29-40.txt
+Leviticus 1-14: https://texun.com/bible/kjv/leviticus-1-14.txt
+Leviticus 15-27: https://texun.com/bible/kjv/leviticus-15-27.txt
+Numbers 1-10: https://texun.com/bible/kjv/numbers-1-10.txt
+Numbers 11-23: https://texun.com/bible/kjv/numbers-11-23.txt
+Numbers 24-36: https://texun.com/bible/kjv/numbers-24-36.txt
+Deuteronomy 1-16: https://texun.com/bible/kjv/deuteronomy-1-16.txt
+Deuteronomy 17-34: https://texun.com/bible/kjv/deuteronomy-17-34.txt
+Joshua 1-12: https://texun.com/bible/kjv/joshua-1-12.txt
+Joshua 13-24: https://texun.com/bible/kjv/joshua-13-24.txt
+Judges 1-10: https://texun.com/bible/kjv/judges-1-10.txt
+Judges 11-21: https://texun.com/bible/kjv/judges-11-21.txt
+Ruth: https://texun.com/bible/kjv/ruth.txt
+1 Samuel 1-16: https://texun.com/bible/kjv/1-samuel-1-16.txt
+1 Samuel 17-31: https://texun.com/bible/kjv/1-samuel-17-31.txt
+2 Samuel 1-13: https://texun.com/bible/kjv/2-samuel-1-13.txt
+2 Samuel 14-24: https://texun.com/bible/kjv/2-samuel-14-24.txt
+1 Kings 1-11: https://texun.com/bible/kjv/1-kings-1-11.txt
+1 Kings 12-22: https://texun.com/bible/kjv/1-kings-12-22.txt
+2 Kings 1-13: https://texun.com/bible/kjv/2-kings-1-13.txt
+2 Kings 14-25: https://texun.com/bible/kjv/2-kings-14-25.txt
+1 Chronicles 1-14: https://texun.com/bible/kjv/1-chronicles-1-14.txt
+1 Chronicles 15-29: https://texun.com/bible/kjv/1-chronicles-15-29.txt
+2 Chronicles 1-20: https://texun.com/bible/kjv/2-chronicles-1-20.txt
+2 Chronicles 21-36: https://texun.com/bible/kjv/2-chronicles-21-36.txt
+Ezra: https://texun.com/bible/kjv/ezra.txt
+Nehemiah: https://texun.com/bible/kjv/nehemiah.txt
+Esther: https://texun.com/bible/kjv/esther.txt
+Job 1-21: https://texun.com/bible/kjv/job-1-21.txt
+Job 22-42: https://texun.com/bible/kjv/job-22-42.txt
+Psalms 1-51: https://texun.com/bible/kjv/psalms-1-51.txt
+Psalms 52-100: https://texun.com/bible/kjv/psalms-52-100.txt
+Psalms 101-150: https://texun.com/bible/kjv/psalms-101-150.txt
+Proverbs 1-16: https://texun.com/bible/kjv/proverbs-1-16.txt
+Proverbs 17-31: https://texun.com/bible/kjv/proverbs-17-31.txt
+Ecclesiastes: https://texun.com/bible/kjv/ecclesiastes.txt
+Song of Solomon: https://texun.com/bible/kjv/song-of-solomon.txt
+Isaiah 1-23: https://texun.com/bible/kjv/isaiah-1-23.txt
+Isaiah 24-43: https://texun.com/bible/kjv/isaiah-24-43.txt
+Isaiah 44-66: https://texun.com/bible/kjv/isaiah-44-66.txt
+Jeremiah 1-19: https://texun.com/bible/kjv/jeremiah-1-19.txt
+Jeremiah 20-36: https://texun.com/bible/kjv/jeremiah-20-36.txt
+Jeremiah 37-52: https://texun.com/bible/kjv/jeremiah-37-52.txt
+Lamentations: https://texun.com/bible/kjv/lamentations.txt
+Ezekiel 1-19: https://texun.com/bible/kjv/ezekiel-1-19.txt
+Ezekiel 20-33: https://texun.com/bible/kjv/ezekiel-20-33.txt
+Ezekiel 34-48: https://texun.com/bible/kjv/ezekiel-34-48.txt
+Daniel: https://texun.com/bible/kjv/daniel.txt
+Hosea: https://texun.com/bible/kjv/hosea.txt
+Joel: https://texun.com/bible/kjv/joel.txt
+Amos: https://texun.com/bible/kjv/amos.txt
+Obadiah: https://texun.com/bible/kjv/obadiah.txt
+Jonah: https://texun.com/bible/kjv/jonah.txt
+Micah: https://texun.com/bible/kjv/micah.txt
+Nahum: https://texun.com/bible/kjv/nahum.txt
+Habakkuk: https://texun.com/bible/kjv/habakkuk.txt
+Zephaniah: https://texun.com/bible/kjv/zephaniah.txt
+Haggai: https://texun.com/bible/kjv/haggai.txt
+Zechariah: https://texun.com/bible/kjv/zechariah.txt
+Malachi: https://texun.com/bible/kjv/malachi.txt
+Matthew 1-15: https://texun.com/bible/kjv/matthew-1-15.txt
+Matthew 16-28: https://texun.com/bible/kjv/matthew-16-28.txt
+Mark: https://texun.com/bible/kjv/mark.txt
+Luke 1-11: https://texun.com/bible/kjv/luke-1-11.txt
+Luke 12-24: https://texun.com/bible/kjv/luke-12-24.txt
+John 1-10: https://texun.com/bible/kjv/john-1-10.txt
+John 11-21: https://texun.com/bible/kjv/john-11-21.txt
+Acts 1-14: https://texun.com/bible/kjv/acts-1-14.txt
+Acts 15-28: https://texun.com/bible/kjv/acts-15-28.txt
+Romans: https://texun.com/bible/kjv/romans.txt
+1 Corinthians: https://texun.com/bible/kjv/1-corinthians.txt
+2 Corinthians: https://texun.com/bible/kjv/2-corinthians.txt
+Galatians: https://texun.com/bible/kjv/galatians.txt
+Ephesians: https://texun.com/bible/kjv/ephesians.txt
+Philippians: https://texun.com/bible/kjv/philippians.txt
+Colossians: https://texun.com/bible/kjv/colossians.txt
+1 Thessalonians: https://texun.com/bible/kjv/1-thessalonians.txt
+2 Thessalonians: https://texun.com/bible/kjv/2-thessalonians.txt
+1 Timothy: https://texun.com/bible/kjv/1-timothy.txt
+2 Timothy: https://texun.com/bible/kjv/2-timothy.txt
+Titus: https://texun.com/bible/kjv/titus.txt
+Philemon: https://texun.com/bible/kjv/philemon.txt
+Hebrews: https://texun.com/bible/kjv/hebrews.txt
+James: https://texun.com/bible/kjv/james.txt
+1 Peter: https://texun.com/bible/kjv/1-peter.txt
+2 Peter: https://texun.com/bible/kjv/2-peter.txt
+1 John: https://texun.com/bible/kjv/1-john.txt
+2 John: https://texun.com/bible/kjv/2-john.txt
+3 John: https://texun.com/bible/kjv/3-john.txt
+Jude: https://texun.com/bible/kjv/jude.txt
+Revelation: https://texun.com/bible/kjv/revelation.txt
