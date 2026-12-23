@@ -1,0 +1,14 @@
+# texun.com
+
+> The open library of Russell H. Ritchey (Texun, Y'neshamah), Waco, Texas. Freely given.
+
+## Scripture, complete and in plain text
+- [List of all Bible files](https://texun.com/bible/index.txt): three public-domain Bibles, one verse per line
+- [Berean Standard Bible, whole](https://texun.com/bible/bsb/bsb.txt)
+- [World English Bible, whole](https://texun.com/bible/web/web.txt)
+- [King James Version, whole](https://texun.com/bible/kjv/kjv.txt)
+
+## Russell H. Ritchey
+- [My Witness](https://texun.com/witness.txt): who he is, in his own words
+- [Statement of Faith](https://texun.com/church-of-one.html)
+- [Site map](https://texun.com/sitemap.xml): every page

@@ -4,14 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Russell H. Ritchey — Texun Enterprises</title>
-<meta name="description" content="Russell H. Ritchey — Texun Enterprises, Waco, Texas. Retired mechanical engineer, author, poet. New and free: I Thought That's What You Meant — A Comedy of Errors in the Age of Intelligence. Read online or download PDF, Kindle and Word. Freely Given — Freely Give — No Rights Reserved (CC0).">
+<meta name="description" content="The Scriptures, first: three whole public-domain Bibles, side by side and in plain text, free for any person and any AI. Kept by Russell H. Ritchey, Texun Enterprises, Waco, Texas: retired mechanical engineer, author, poet. Freely Given — Freely Give.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://texun.com/">
-<meta property="og:title" content="I Thought That's What You Meant — A Comedy of Errors in the Age of Intelligence">
-<meta property="og:description" content="A retired engineer carries messages between four artificial intelligences and rebuilds, for free, the committee room he retired from. Across the alley, Earl is building a shed. Free to read and download.">
-<meta property="og:image" content="https://texun.com/i-thought-thats-what-you-meant/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:title" content="The Scriptures, first — texun.com">
+<meta property="og:description" content="The Scriptures, first: three whole public-domain Bibles, side by side and in plain text, free for any person and any AI. Kept by Russell H. Ritchey, Texun Enterprises, Waco, Texas: retired mechanical engineer, author, poet. Freely Given — Freely Give.">
+<meta property="og:image" content="https://texun.com/assets/texun-marque.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -243,12 +241,48 @@
 <body>
 
 <nav class="tabs" role="tablist" aria-label="Sections">
-  <button class="brand" data-t="who" aria-label="Texun Enterprises — Who I Am"><span class="b-top">TEXUN</span><img src="assets/texun-buckle-front.png" alt="" width="52" height="33"><span class="b-bot">ENTERPRISES</span></button>
+  <button class="brand" data-t="scripture" aria-label="Texun Enterprises — home"><span class="b-top">TEXUN</span><img src="assets/texun-buckle-front.png" alt="" width="52" height="33"><span class="b-bot">ENTERPRISES</span></button>
+  <button class="tab" role="tab" id="t-scripture" aria-controls="scripture" data-t="scripture">The Scriptures</button>
   <button class="tab" role="tab" id="t-who" aria-controls="who" data-t="who">Who I Am</button>
   <button class="tab" role="tab" id="t-library" aria-controls="library" data-t="library">My Work</button>
   <button class="tab star" role="tab" id="t-book" aria-controls="book" data-t="book">&#9733; New Book</button>
   <button class="tab" role="tab" id="t-find" aria-controls="find" data-t="find">Find Me</button>
 </nav>
+
+<!-- THE SCRIPTURES -->
+<section class="panel" id="scripture" role="tabpanel" aria-labelledby="t-scripture">
+<div class="wrap">
+  <p class="eyebrow">First and foremost</p>
+  <h1>The Scriptures</h1>
+  <div class="horizon" aria-hidden="true"></div>
+  <p class="heart">&ldquo;In the beginning was the Word, and the Word was with God, and the Word was God.&rdquo;<br><span style="font-size:.8em;opacity:.85">&mdash; John 1:1</span></p>
+  <p class="role">The whole of Scripture, free for any person and any AI, to read, to copy and to give away. It speaks for itself. Everything else on this site is one man&rsquo;s witness, and stands under it.</p>
+  <ul class="doors">
+    <li class="reveal"><a class="door feature" href="bible/read.html"><span>
+      <span class="tag">Read</span>
+      <span class="name">Open the Scriptures, side by side</span>
+      <span class="note">Any chapter in three public-domain Bibles, verse beside verse.</span></span>
+    </a></li>
+    <li class="reveal"><a class="door" href="bible/index.html">
+      <span class="tag">Copy &middot; Give away</span>
+      <span class="name">Every book in plain text</span>
+      <span class="note">Berean Standard Bible, World English Bible, King James Version. Nothing to break, and any AI can read it.</span>
+    </a></li>
+  </ul>
+  <p class="marks-head">How it is kept here</p>
+  <div class="card"><h3>Praised</h3><p>&ldquo;In God, I will praise his word. In Yahweh, I will praise his word.&rdquo; <span style="color:var(--muted)">&mdash; Psalm 56:10</span></p></div>
+  <div class="card"><h3>Heard</h3><p>&ldquo;For who has stood in the council of Yahweh, that he should perceive and hear his word? Who has listened to my word, and heard it?&rdquo; <span style="color:var(--muted)">&mdash; Jeremiah 23:18</span></p></div>
+  <div class="card"><h3>Weighed among many witnesses</h3><p>&ldquo;Where there is no wise guidance, the nation falls, but in the multitude of counselors there is victory.&rdquo; <span style="color:var(--muted)">&mdash; Proverbs 11:14</span></p></div>
+  <p class="shopline">&ldquo;You search the Scriptures, because you think that in them you have eternal life; and these are they which testify about me.&rdquo;<br>&mdash; John 5:39</p>
+  <ul class="doors">
+    <li class="reveal"><a class="door" href="#who" data-go="who">
+      <span class="tag">And who keeps this page?</span>
+      <span class="name">Who I Am</span>
+      <span class="note">Russell H. Ritchey, Waco, Texas. My witness, the good and the not good.</span>
+    </a></li>
+  </ul>
+</div>
+</section>
 
 <!-- WHO I AM -->
 <section class="panel" id="who" role="tabpanel" aria-labelledby="t-who">
@@ -779,11 +813,11 @@ Pass it on.</div>
 
 <script>
 (function(){
-  var ids=['who','library','book','find'];
-  var alias={home:'who',about:'who'};
+  var ids=['scripture','who','library','book','find'];
+  var alias={home:'scripture',bible:'scripture',scriptures:'scripture',about:'who'};
   function show(id){
     if(alias[id]) id=alias[id];
-    if(ids.indexOf(id)<0) id='who';
+    if(ids.indexOf(id)<0) id='scripture';
     ids.forEach(function(k){
       document.getElementById(k).classList.toggle('on',k===id);
       document.getElementById('t-'+k).setAttribute('aria-selected',k===id?'true':'false');
