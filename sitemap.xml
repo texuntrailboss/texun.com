@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://texun.com/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://texun.com/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://texun.com/bible/index.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://texun.com/bible/read.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://texun.com/bible/index.txt</loc><lastmod>2026-12-23</lastmod></url>
@@ -290,13 +290,14 @@
   <url><loc>https://texun.com/bible/kjv/jude.txt</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://texun.com/bible/kjv/revelation.txt</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://texun.com/bible/kjv/kjv.txt</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://texun.com/witness.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://texun.com/poems.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://texun.com/witness.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://texun.com/church-of-one.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://texun.com/yanity.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://texun.com/life.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://texun.com/tribune.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://texun.com/reason-to-the-question.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://texun.com/the-adjudication-gap.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://texun.com/the-adjudication-gap.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://texun.com/the-adjudication-gap-brief.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://texun.com/the-architecture-of-addressability.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://texun.com/the-terminal-test.html</loc><lastmod>2026-12-20</lastmod></url>
@@ -317,7 +318,7 @@
   <url><loc>https://texun.com/is-nothing-holy-anymore.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://texun.com/a-vocabulary-for-the-return.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://texun.com/to-all-the-world.html</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://texun.com/witness.txt</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://texun.com/witness.txt</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://texun.com/footprint.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://texun.com/awake-you-who-sleep.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://texun.com/bread-to-share.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -326,4 +327,5 @@
   <url><loc>https://texun.com/the-beginning/index.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://texun.com/the-beginning/read.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://texun.com/llms.txt</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://texun.com/hew-new.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
