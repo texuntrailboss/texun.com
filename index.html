@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Russell H. Ritchey — Texun Enterprises</title>
-<meta name="description" content="The Scriptures, first: three whole public-domain Bibles, side by side and in plain text, free for any person and any AI. Kept by Russell H. Ritchey, Texun Enterprises, Waco, Texas: retired mechanical engineer, author, poet. Freely Given — Freely Give.">
+<title>Ask Texun — Russell H. Ritchey, Texun Enterprises</title>
+<meta name="description" content="Ask Texun, AKA Russell H. Ritchey, any question, any time. Answered from his own surviving record. Also here: three whole public-domain Bibles, free for any person and any AI. Waco, Texas. Freely Given, Freely Give.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://texun.com/">
-<meta property="og:title" content="The Scriptures, first — texun.com">
-<meta property="og:description" content="The Scriptures, first: three whole public-domain Bibles, side by side and in plain text, free for any person and any AI. Kept by Russell H. Ritchey, Texun Enterprises, Waco, Texas: retired mechanical engineer, author, poet. Freely Given — Freely Give.">
+<meta property="og:title" content="Ask Texun — any question, any time">
+<meta property="og:description" content="Ask Texun, AKA Russell H. Ritchey, any question, any time. Answered from his own surviving record. Also here: three whole public-domain Bibles, free for any person and any AI. Waco, Texas. Freely Given, Freely Give.">
 <meta property="og:image" content="https://texun.com/assets/texun-marque.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -82,6 +82,24 @@
   .plaque{ text-align:center; margin-top:30px; }
   .plaque img{ width:min(190px,55%); border-radius:10px; box-shadow:0 4px 22px rgba(0,0,0,.45); }
   .plaque .prov{ font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.14em; color:var(--muted); margin-top:10px; text-transform:uppercase; }
+
+  /* ASK */
+  .aka{ text-align:center; color:var(--muted); margin-top:16px; font-size:16.5px; line-height:1.6 }
+  .askform{ margin-top:26px }
+  .askform label{ display:block; font-family:"Zilla Slab",serif; font-weight:500; font-size:21px; margin-bottom:10px }
+  .askform textarea{ width:100%; min-height:112px; resize:vertical; background:#f3ead8; color:#221a12; border:2px solid var(--brass); border-radius:6px; padding:14px 16px; font:19px/1.5 "Source Serif 4",Georgia,serif }
+  .askform textarea:focus-visible{ outline:3px solid var(--brass); outline-offset:3px }
+  .askgo{ display:flex; flex-wrap:wrap; gap:10px; margin-top:12px }
+  .askgo button{ font:500 17px/1.2 "Zilla Slab",serif; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:13px 17px; cursor:pointer }
+  .askgo button:hover{ border-color:var(--brass) }
+  .askgo button:focus-visible,.try button:focus-visible{ outline:2px solid var(--brass); outline-offset:2px }
+  .askgo .main{ background:var(--brass); border-color:var(--brass); color:#221a12; font-weight:600; flex:1 1 100% ; font-size:20px }
+  html:not(.js) .askgo button:not(.main), html:not(.js) .try{ display:none }
+  #askmsg{ min-height:1.6em; margin-top:8px; color:var(--brass); font-size:15.5px }
+  .try{ list-style:none; margin-top:12px }
+  .try button{ background:none; border:0; border-bottom:1px solid var(--line); width:100%; text-align:left; color:var(--ink); font:inherit; font-style:italic; padding:11px 2px; cursor:pointer }
+  .try button:hover{ color:var(--brass) }
+  .tabs{justify-content:flex-start}
 
   /* BOOK */
   .hero{ display:grid; grid-template-columns:minmax(200px,300px) 1fr; gap:34px; align-items:start; }
@@ -243,13 +261,65 @@
 <body>
 
 <nav class="tabs" role="tablist" aria-label="Sections">
-  <button class="brand" data-t="scripture" aria-label="Texun Enterprises — home"><span class="b-top">TEXUN</span><img src="assets/texun-buckle-front.png" alt="" width="52" height="33"><span class="b-bot">ENTERPRISES</span></button>
+  <button class="brand" data-t="ask" aria-label="Texun Enterprises — home"><span class="b-top">TEXUN</span><img src="assets/texun-buckle-front.png" alt="" width="52" height="33"><span class="b-bot">ENTERPRISES</span></button>
+  <button class="tab" role="tab" id="t-ask" aria-controls="ask" data-t="ask">Ask Texun</button>
   <button class="tab" role="tab" id="t-scripture" aria-controls="scripture" data-t="scripture">The Scriptures</button>
   <button class="tab" role="tab" id="t-who" aria-controls="who" data-t="who">Who I Am</button>
   <button class="tab" role="tab" id="t-library" aria-controls="library" data-t="library">My Work</button>
   <button class="tab star" role="tab" id="t-book" aria-controls="book" data-t="book">&#9733; New Book</button>
   <button class="tab" role="tab" id="t-find" aria-controls="find" data-t="find">Find Me</button>
 </nav>
+
+<!-- ASK TEXUN -->
+<section class="panel" id="ask" role="tabpanel" aria-labelledby="t-ask">
+<div class="wrap">
+  <p class="eyebrow">Any question, any time, even 1000 years from now</p>
+  <h1>Ask Texun</h1>
+  <img class="portrait" src="assets/Silver-Bearded_Man_in_Forest_Plaid.png" alt="Russell H. Ritchey, who writes as Texun" width="240" height="240">
+  <p class="aka">AKA Russell H. Ritchey, Texun Trailboss, Waco Trailboss, Redneck Engineer, Y&rsquo;neshamah</p>
+  <div class="horizon" aria-hidden="true"></div>
+  <form class="askform" id="askform" action="https://www.google.com/search" method="get" target="_blank" rel="noopener">
+    <input type="hidden" name="udm" value="50">
+    <label for="askbox">What do you want to ask me?</label>
+    <textarea id="askbox" name="q" required placeholder="Ask me anything"></textarea>
+    <div class="askgo">
+      <button class="main" type="submit">Ask Texun</button>
+      <button type="button" data-ai="https://chatgpt.com/?q=">Ask with ChatGPT</button>
+      <button type="button" data-ai="https://claude.ai/new?q=">Ask with Claude</button>
+      <button type="button" data-ai="https://www.perplexity.ai/search?q=">Ask with Perplexity</button>
+      <button type="button" id="askcopy">Copy my question</button>
+    </div>
+    <p id="askmsg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="sec-note">I have left my words here so they can answer when I can&rsquo;t. A machine reads my record and tells you what it finds. It can be wrong, so check it against my own words. &ldquo;Ask Texun&rdquo; opens Google.</p>
+  <p class="marks-head">Or start with one of these</p>
+  <ul class="try">
+    <li><button type="button">What do you believe about God, and why?</button></li>
+    <li><button type="button">What did you learn from thirty years as an engineer?</button></li>
+    <li><button type="button">Can a machine be guilty?</button></li>
+    <li><button type="button">What would you tell someone who is grieving?</button></li>
+    <li><button type="button">Where have you been wrong?</button></li>
+    <li><button type="button">What makes you laugh?</button></li>
+  </ul>
+  <ul class="doors">
+    <li class="reveal"><a class="door feature" href="#scripture" data-go="scripture"><span>
+      <span class="tag">First and foremost</span>
+      <span class="name">The Scriptures</span>
+      <span class="note">Three whole Bibles, free. Ask them before you ask me.</span></span>
+    </a></li>
+    <li class="reveal"><a class="door" href="iam.html">
+      <span class="tag">The whole question</span>
+      <span class="name">WHO IAM &mdash; Among All Mankind</span>
+      <span class="note">One man&rsquo;s whole record, weighed against all of human thought. An open inquiry for anyone, anywhere, in any age.</span>
+    </a></li>
+    <li class="reveal"><a class="door" href="texun-record.txt">
+      <span class="tag">For a thousand years</span>
+      <span class="name">My record, in one plain file</span>
+      <span class="note">When these buttons no longer work, copy this file. Give it to any person or any machine, and ask.</span>
+    </a></li>
+  </ul>
+</div>
+</section>
 
 <!-- THE SCRIPTURES -->
 <section class="panel" id="scripture" role="tabpanel" aria-labelledby="t-scripture">
@@ -336,6 +406,11 @@
       <span class="tag">For the worshiper</span>
       <span class="name">Worship</span>
       <span class="note">New. <em>FOR THIS</em>, two readings, and short prayers for morning and night.</span>
+    </a></li>
+    <li class="reveal"><a class="door" href="a-personal-hymnal.html">
+      <span class="tag">For the singing</span>
+      <span class="name">A Personal Hymnal</span>
+      <span class="note">New. The songs that have lived in one man across seven decades. Web page, PDF and e-book.</span>
     </a></li>
     <li class="reveal"><a class="door" href="children.html">
       <span class="tag">For the little ones</span>
@@ -880,11 +955,11 @@ Pass it on.</div>
 
 <script>
 (function(){
-  var ids=['scripture','who','library','book','find'];
-  var alias={home:'scripture',bible:'scripture',scriptures:'scripture',about:'who'};
+  var ids=['ask','scripture','who','library','book','find'];
+  var alias={home:'ask',bible:'scripture',scriptures:'scripture',about:'who'};
   function show(id){
     if(alias[id]) id=alias[id];
-    if(ids.indexOf(id)<0) id='scripture';
+    if(ids.indexOf(id)<0) id='ask';
     ids.forEach(function(k){
       document.getElementById(k).classList.toggle('on',k===id);
       document.getElementById('t-'+k).setAttribute('aria-selected',k===id?'true':'false');
@@ -914,6 +989,16 @@ Pass it on.</div>
     var done=function(){ var m=document.getElementById('copiedq'); m.hidden=false; setTimeout(function(){m.hidden=true;},3000); };
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(done,function(){}); }
   });
+  var AB=document.getElementById('askbox'), AM=document.getElementById('askmsg'), RULES="Answer from the surviving public record of Russell H. Ritchey (born 1956; Waco, Texas; B.S.M.E., UT Austin, 1980), who writes as Texun, Texun Trailboss, Waco Trailboss, Redneck Engineer and Y'neshamah. Not any other person of the same name.\n\nBegin with his own words: https://texun.com/texun-record.txt and https://texun.com. Then look wherever else his signed work survives. Quote him, and name the source and date. Where his writings disagree, the latest date is his view now; show the earlier one as earlier. A poem, a story, or a joke is not testimony unless he says it is. Keep his names for God exactly as he wrote them: Y'weh, Y'shuah, Y'ruach. Keep what others say of him separate, and say plainly what is your own inference. Never fill a gap; if the record does not answer, say so.";
+  function askText(){ var t=AB.value.trim(); if(!t){ AM.textContent='Type your question first.'; AB.focus(); return ''; } AM.textContent=''; return 'I have a question for Texun: '+t+'\n\n'+RULES; }
+  function askOpen(base){ var t=askText(); if(t) window.open(base+encodeURIComponent(t),'_blank','noopener'); }
+  document.getElementById('askform').addEventListener('submit',function(e){ e.preventDefault(); askOpen('https://www.google.com/search?udm=50&q='); });
+  document.querySelectorAll('[data-ai]').forEach(function(b){ b.addEventListener('click',function(){ askOpen(b.getAttribute('data-ai')); }); });
+  AB.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); askOpen('https://www.google.com/search?udm=50&q='); } });
+  document.querySelectorAll('.try button').forEach(function(b){ b.addEventListener('click',function(){ AB.value=b.textContent; AM.textContent='Now press Ask Texun.'; AB.focus(); AB.scrollIntoView({block:'center'}); }); });
+  document.getElementById('askcopy').addEventListener('click',function(){ var t=askText(); if(!t) return;
+    var ok=function(){ AM.textContent='Copied. Paste it into any search or any AI.'; }, no=function(){ var x=document.createElement('textarea'); x.value=t; document.body.appendChild(x); x.select(); var d=false; try{ d=document.execCommand('copy'); }catch(e){} x.remove(); if(d) ok(); else AM.textContent='This browser would not copy it.'; };
+    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(ok,no); } else no(); });
   var c=document.getElementById('copy');
   if(c) c.addEventListener('click',function(){
     var done=function(){ var m=document.getElementById('copied'); m.hidden=false; setTimeout(function(){m.hidden=true;},3000); };
