@@ -101,6 +101,34 @@
   .try button:hover{ color:var(--brass) }
   .tabs{justify-content:flex-start}
 
+  .answers{ margin-top:34px; scroll-margin-top:64px }
+  .answers .qh{ font-size:26px; line-height:1.25; margin:0 0 8px; scroll-margin-top:92px; overflow-wrap:anywhere }
+  .answers .qh:focus{ outline:none }
+  .voice{ color:var(--muted); font-size:15.5px; margin:14px 0 4px }
+  .nope{ font-family:"Zilla Slab",Georgia,serif; font-weight:600; font-size:27px; line-height:1.25; margin-top:14px }
+  .ans{ background:#f3ead8; color:#221a12; border-radius:6px; padding:22px 22px 16px; margin-top:14px; box-shadow:0 4px 20px rgba(0,0,0,.35) }
+  .ans blockquote{ font-size:19px; line-height:1.6 }
+  .ans blockquote p{ white-space:pre-line; overflow-wrap:anywhere }
+  .ans blockquote p+p{ margin-top:12px }
+  .ans .scr{ font-style:italic; font-size:17px; padding-left:14px; border-left:2px solid #c9973f }
+  .ans .scl{ display:block; font-style:normal; font-size:13px; color:#6b573b }
+  .ans figcaption{ margin-top:16px; padding-top:12px; border-top:1px solid #d6c6a6; font-size:15px; line-height:1.5; color:#4d3d28 }
+  .ans figcaption a{ color:#7a3414 }
+  .ans .kind::after{ content:": " }
+  .ans .when{ display:block; color:#6b573b }
+  .ans summary,.more summary,.outside summary{ cursor:pointer; padding:6px 0 }
+  .more,.outside{ margin-top:18px }
+  .more summary,.outside summary{ color:var(--brass) }
+  .care{ background:#f3ead8; color:#221a12; border:3px solid var(--brass); border-radius:6px; padding:18px 20px; margin-top:14px; font-size:18px }
+  .care .big{ font-family:"Zilla Slab",Georgia,serif; font-weight:600; font-size:23px; line-height:1.3 }
+  .care p+p{ margin-top:8px }
+  .care a{ color:#7a3414; font-weight:600 }
+  .act{ margin-top:16px }
+  .act button{ font:500 16px/1.2 "Zilla Slab",Georgia,serif; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:11px 15px; cursor:pointer }
+  .act button:hover{ border-color:var(--brass) }
+  .act button:focus-visible,.answers summary:focus-visible,.outside summary:focus-visible{ outline:2px solid var(--brass); outline-offset:2px }
+  .act span{ margin-left:12px; color:var(--brass); font-size:15px }
+
   /* BOOK */
   .hero{ display:grid; grid-template-columns:minmax(200px,300px) 1fr; gap:34px; align-items:start; }
   @media (max-width:700px){ .hero{grid-template-columns:1fr} .hero .cover{max-width:300px;margin:0 auto} }
@@ -284,14 +312,11 @@
     <textarea id="askbox" name="q" required placeholder="Ask me anything"></textarea>
     <div class="askgo">
       <button class="main" type="submit">Ask Texun</button>
-      <button type="button" data-ai="https://chatgpt.com/?q=">Ask with ChatGPT</button>
-      <button type="button" data-ai="https://claude.ai/new?q=">Ask with Claude</button>
-      <button type="button" data-ai="https://www.perplexity.ai/search?q=">Ask with Perplexity</button>
-      <button type="button" id="askcopy">Copy my question</button>
     </div>
     <p id="askmsg" role="status" aria-live="polite"></p>
   </form>
-  <p class="sec-note">I have left my words here so they can answer when I can&rsquo;t. A machine reads my record and tells you what it finds. It can be wrong, so check it against my own words. &ldquo;Ask Texun&rdquo; opens Google.</p>
+  <p class="sec-note">This page searches his record and shows you his own words, with the source. It adds nothing of its own. When he left no answer, it says so.</p>
+  <section class="answers" id="answers" aria-label="The answer" hidden></section>
   <p class="marks-head">Or start with one of these</p>
   <ul class="try">
     <li><button type="button">What do you believe about God, and why?</button></li>
@@ -301,6 +326,17 @@
     <li><button type="button">Where have you been wrong?</button></li>
     <li><button type="button">What makes you laugh?</button></li>
   </ul>
+  <details class="outside" id="outside">
+    <summary>Ask an outside machine instead</summary>
+    <p class="voice">These send your question to another company, along with instructions to read his record. A machine there writes the answer, and it can be wrong. Check it against his own words.</p>
+    <div class="askgo">
+      <button type="button" data-ai="https://www.google.com/search?udm=50&amp;q=">Ask with Google</button>
+      <button type="button" data-ai="https://chatgpt.com/?q=">Ask with ChatGPT</button>
+      <button type="button" data-ai="https://claude.ai/new?q=">Ask with Claude</button>
+      <button type="button" data-ai="https://www.perplexity.ai/search?q=">Ask with Perplexity</button>
+      <button type="button" id="askcopy">Copy my question</button>
+    </div>
+  </details>
   <ul class="doors">
     <li class="reveal"><a class="door feature" href="#scripture" data-go="scripture"><span>
       <span class="tag">First and foremost</span>
@@ -316,6 +352,11 @@
       <span class="tag">For a thousand years</span>
       <span class="name">My record, in one plain file</span>
       <span class="note">When these buttons no longer work, copy this file. Give it to any person or any machine, and ask.</span>
+    </a></li>
+    <li class="reveal"><a class="door" href="ask.html" download="Ask Texun.html">
+      <span class="tag">Keep a copy</span>
+      <span class="name">Ask Texun, in one file</span>
+      <span class="note">Save it to a phone, a computer or a USB stick. Open it and ask, with no internet.</span>
     </a></li>
   </ul>
 </div>
@@ -953,6 +994,7 @@ Pass it on.</div>
 
 <footer><img class="seal reveal" src="assets/1796923250762_image.png" alt="TEXUN — 100% Pure" width="96" height="96"><br>This site: no rights reserved. Each work states its own license. <span class="give">Take what helps.</span></footer>
 
+<script src="ask.js"></script>
 <script>
 (function(){
   var ids=['ask','scripture','who','library','book','find'];
@@ -992,10 +1034,10 @@ Pass it on.</div>
   var AB=document.getElementById('askbox'), AM=document.getElementById('askmsg'), RULES="Answer from the surviving public record of Russell H. Ritchey (born 1956; Waco, Texas; B.S.M.E., UT Austin, 1980), who writes as Texun, Texun Trailboss, Waco Trailboss, Redneck Engineer and Y'neshamah. Not any other person of the same name.\n\nBegin with his own words: https://texun.com/texun-record.txt and https://texun.com. Then look wherever else his signed work survives. Quote him, and name the source and date. Where his writings disagree, the latest date is his view now; show the earlier one as earlier. A poem, a story, or a joke is not testimony unless he says it is. Keep his names for God exactly as he wrote them: Y'weh, Y'shuah, Y'ruach. Keep what others say of him separate, and say plainly what is your own inference. Never fill a gap; if the record does not answer, say so.";
   function askText(){ var t=AB.value.trim(); if(!t){ AM.textContent='Type your question first.'; AB.focus(); return ''; } AM.textContent=''; return 'I have a question for Texun: '+t+'\n\n'+RULES; }
   function askOpen(base){ var t=askText(); if(t) window.open(base+encodeURIComponent(t),'_blank','noopener'); }
-  document.getElementById('askform').addEventListener('submit',function(e){ e.preventDefault(); askOpen('https://www.google.com/search?udm=50&q='); });
+  var askHere=TEXUN_ASK.mount({form:document.getElementById('askform'),input:AB,out:document.getElementById('answers'),msg:AM});
+  if(ids.indexOf(location.hash.slice(1))<1) window.addEventListener('load',function(){ setTimeout(TEXUN_ASK.load,600); });
   document.querySelectorAll('[data-ai]').forEach(function(b){ b.addEventListener('click',function(){ askOpen(b.getAttribute('data-ai')); }); });
-  AB.addEventListener('keydown',function(e){ if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); askOpen('https://www.google.com/search?udm=50&q='); } });
-  document.querySelectorAll('.try button').forEach(function(b){ b.addEventListener('click',function(){ AB.value=b.textContent; AM.textContent='Now press Ask Texun.'; AB.focus(); AB.scrollIntoView({block:'center'}); }); });
+  document.querySelectorAll('#ask > .wrap > .try button').forEach(function(b){ b.addEventListener('click',function(){ askHere(b.textContent); }); });
   document.getElementById('askcopy').addEventListener('click',function(){ var t=askText(); if(!t) return;
     var ok=function(){ AM.textContent='Copied. Paste it into any search or any AI.'; }, no=function(){ var x=document.createElement('textarea'); x.value=t; document.body.appendChild(x); x.select(); var d=false; try{ d=document.execCommand('copy'); }catch(e){} x.remove(); if(d) ok(); else AM.textContent='This browser would not copy it.'; };
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(ok,no); } else no(); });
