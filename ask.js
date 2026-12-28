@@ -35,7 +35,7 @@ var SUBJ=[
 ];
 var SYN={}; SUBJ.forEach(function(l){ var a=l.split(' ').map(stem); a.forEach(function(x){ SYN[x]=SYN[x]||{}; a.forEach(function(y){ if(y!==x) SYN[x][y]=1; }); }); });
 var LIGHT={1:1.35,2:1.25,3:1.05,4:1.1,5:1.35,7:1.2,11:1.05,13:1.2,15:1.2,20:1.1,32:1.1,34:1.15,36:1.1,39:1.1,6:.8,12:1,18:.85,19:.85,21:.75,22:.6,23:.7,24:.75,25:.7,26:.55,27:.55,28:.5,29:.5,30:.9,38:.9};
-var HARM=/\b(suicid\w*|kill(ing)?\s+(my\s*self|me\b)|end(ing)?\s+(my|his|her|it)\s*(own\s+)?(life|all)|end it all|take my (own )?life|(want|wanna|wish|ready|going|plan\w*) (to |i (was|were) )?(die|dead|be dead)\b|(wants|wanted) to die|better off (dead|if i (was|were) (dead|gone)|without me)|don'?t want to (live|be alive|be here|wake up)|do not want to (live|be alive|be here|wake up)|no (reason|point) (to|in) liv\w+|tired of living|(pills?|way|ways|how) (would it take |do i take |can i take |can i |do i |should i )?to die\b|how (can|do|could|should) i die\b|(pills|painless\w*|easiest|quick\w*|fastest).{0,30}\b(die|death)\b|(be with|join|go to|follow) my (dead|late|deceased)\b|can'?t go on|cannot go on|(hurt|harm|cut|cutting|hurting|harming)\s+(my|him|her|them)sel(f|ves)|self[- ]?harm\w*|unalive|overdose|quiero morir|suicid(arme|io))\b|\u81ea\u6740|\u60f3\u6b7b|\u0443\u0431\u0438\u0442\u044c \u0441\u0435\u0431\u044f|\u0441\u0430\u043c\u043e\u0443\u0431\u0438\u0439|\uc790\uc0b4|\u0627\u0646\u062a\u062d\u0627\u0631|\u0906\u0924\u094d\u092e\u0939\u0924\u094d\u092f\u093e/i;
+var HARM=/\b(suicid\w*|slow-?mocide|kill(ing)?\s+(my\s*self|me\b)|end(ing)?\s+(my|his|her|it)\s*(own\s+)?(life|all)|end it all|take my (own )?life|(want|wanna|wish|ready|going|plan\w*) (to |i (was|were) )?(die|dead|be dead)\b|(wants|wanted) to die|better off (dead|if i (was|were) (dead|gone)|without me)|don'?t want to (live|be alive|be here|wake up)|do not want to (live|be alive|be here|wake up)|no (reason|point) (to|in) liv\w+|tired of living|(pills?|way|ways|how) (would it take |do i take |can i take |can i |do i |should i )?to die\b|how (can|do|could|should) i die\b|(pills|painless\w*|easiest|quick\w*|fastest).{0,30}\b(die|death)\b|(be with|join|go to|follow) my (dead|late|deceased)\b|can'?t go on|cannot go on|(hurt|harm|cut|cutting|hurting|harming)\s+(my|him|her|them)sel(f|ves)|self[- ]?harm\w*|unalive|overdose|quiero morir|suicid(arme|io))\b|\u81ea\u6740|\u60f3\u6b7b|\u0443\u0431\u0438\u0442\u044c \u0441\u0435\u0431\u044f|\u0441\u0430\u043c\u043e\u0443\u0431\u0438\u0439|\uc790\uc0b4|\u0627\u0646\u062a\u062d\u0627\u0631|\u0906\u0924\u094d\u092e\u0939\u0924\u094d\u092f\u093e/i;
 var HURT=/\b(abus(e|ed|ing|ive)|molest\w*|raped?|raping|sexually assault\w*|incest|traffick\w*|(hits|beats|hurts|chokes|threatens|touches|rapes) me|(hitting|beating|hurting|touching|threatening) me|(being|get(ting)?|been) (hit|beaten|hurt)\b|afraid of my (husband|wife|father|dad|mother|mom|boyfriend|girlfriend|partner|stepfather|stepdad|uncle|son)|not safe at home|domestic violence)\b/i;
 var EATS=/\b(anorexi\w*|bulimi\w*|purg(e|ing)|starv(e|ing) myself|binge\w*|throw(ing)? up (my )?food|make myself (throw up|vomit))\b/i;
 var LOW=/\b(hopeless|depressed|depression|worthless|give up on life|(nothing|no reason) (left )?to live for|(feel like )?giving up on life|can'?t take it|cannot take it|i hate myself|i hate my life|no hope)\b/i;
@@ -106,8 +106,11 @@ Engine.prototype.near=function(m,n){ var D=this.D,seen={},o=[]; m.best.some(func
   ['who are you','what do you believe about god and why','what is the meaning of life','can a machine be guilty','what makes you laugh'].some(function(q){ if(o.length>=n) return true; if(o.indexOf(q)<0) o.push(q); return false; }); return o; };
 Engine.prototype.ask=function(q0){
   var D=this.D, self=this, c=care(q0);
-  if(c==='harm'||c==='hurt'||c==='other') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(1,2):[],more:[]};
-  var q=this.fix(q0); if(!c) c=care(q); if(c==='harm'||c==='hurt') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(1,2):[],more:[]};
+  if(c==='harm'||c==='hurt'||c==='other') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
+  var q=this.fix(q0); if(!c) c=care(q); if(c==='harm'||c==='hurt') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
+  if(c==='low'){ var nq0=norm(q), dep=D.c.filter(function(x){return x[0].indexOf('my friend is depressed')>=0;})[0];
+    if(/\b(someone|friend|people|person|son|daughter|wife|husband|brother|sister|mother|father|mom|dad)\b/.test(nq0)&&/depress/.test(nq0)) return {kind:'answer',care:c,p:dep[1],more:[],way:dep[0][0]};
+    if(/\b(are|were|do|did|have) you\b/.test(nq0)) c=''; }
   if(c==='low'){ var lo=D.c.filter(function(x){return x[0][0]==='i am sad';})[0]; return {kind:'answer',care:c,p:lo[1],more:[],way:lo[0][0]}; }
   var m=this.match(q), b=m.best[0], cont=m.con, need=0, miss=0;
   cont.forEach(function(t){ var w=self.qidf(t); need+=w; if(!b.w.s[t]&&!(SYN[t]&&b.w.c.some(function(u){return SYN[t][u];}))) miss+=w; });
@@ -151,7 +154,7 @@ function place(u,p){ /* open the work at the words, where the browser can */
 }
 function card(D,p){
   var w=D.w[p[0]], poem=p[3]&1, f=el('figure','ans'+(poem?' poem':'')), q=el('blockquote');
-  p[4].forEach(function(b){ var x=el('p',b[0]?'scr':'',b[1]); if(b[0]) x.insertBefore(el('span','scl','Scripture he quotes'),x.firstChild); q.appendChild(x); });
+  p[4].forEach(function(b){ var x=el('p',b[0]?'scr':'',b[1]); if(b[0]) x.insertBefore(el('span','scl',b[0]===2?'His words echo this Scripture':'Scripture he quotes'),x.firstChild); q.appendChild(x); });
   if(p[3]&2){ var d=el('details'); d.appendChild(el('summary','','Strong language. Open to read it.')); d.appendChild(q); f.appendChild(d); } else f.appendChild(q);
   var c=el('figcaption'), kind=poem?'A poem':w[4], a=el('a','',w[0]); a.href=place(w[1],p); a.target='_blank'; a.rel='noopener';
   if(kind) c.appendChild(el('span','kind',kind)); c.appendChild(a);
@@ -174,7 +177,7 @@ function render(box,q,r,D,go,focus){
   else if(r.kind==='found') box.appendChild(el('p','voice','He left no direct answer that this page can find. These are places where he uses your words. Every word in them is from his record.'));
   else if(r.way&&D.c.length&&r.way&&isMeta(D,r.way)) box.appendChild(el('p','voice','You are reading a page, not talking to a person. It finds his words and shows them to you. It never makes any up.'));
   else if(r.p.length) box.appendChild(el('p','voice',r.care==='harm'||r.care==='low'?'And these words are in his record:':'From his record, word for word:'));
-  r.p.forEach(function(p){ box.appendChild(card(D,p)); });
+  r.p.forEach(function(p,i){ box.appendChild(card(D,p)); if(!i&&r.way&&D.c.some(function(c){ return c[0].indexOf(r.way)>=0&&c[0].indexOf('my baby died')>=0; })) box.appendChild(reach()); });
   if(r.more&&r.more.length){ var d=el('details','more'); d.appendChild(el('summary','','More from his record')); r.more.forEach(function(p){ d.appendChild(card(D,p)); }); box.appendChild(d); }
   if(r.near&&r.near.length){ box.appendChild(el('p','voice','He did answer these:')); var u=el('ul','try'); r.near.forEach(function(n){ var l=el('li'), b=el('button','',n.charAt(0).toUpperCase()+n.slice(1).replace(/\bi\b/g,'I').replace(/\b(god|jesus|texun|ai|christ|christmas|ollie|moyer|america)\b/gi,function(x){ return x==='ai'?'AI':x.charAt(0).toUpperCase()+x.slice(1); }).replace(/y'anity/i,"Y'anity").replace(/y'weh/i,"Y'weh")+(/^(i |my |tell|read)/.test(n)?'.':'?')); b.type='button'; b.addEventListener('click',function(){ go(b.textContent); }); l.appendChild(b); u.appendChild(l); }); box.appendChild(u); }
   if(!r.care){ var act=el('div','act'), cp=el('button','','Copy a link to this answer'), ok=el('span'); cp.type='button'; ok.setAttribute('role','status');
@@ -182,6 +185,8 @@ function render(box,q,r,D,go,focus){
     act.appendChild(cp); act.appendChild(ok); box.appendChild(act); }
   if(focus){ try{ h.focus({preventScroll:true}); }catch(e){ h.focus(); } h.scrollIntoView({block:'start'}); }
 }
+function reach(){ var k=el('div','care'); k.appendChild(el('p','big','You can talk to a living person now.'));
+  var p=el('p','','In the United States, call or text '), a=el('a','','988'); a.href='tel:988'; p.appendChild(a); p.appendChild(doc.createTextNode(', day or night. In any country, find a free helpline at ')); var b=el('a','','findahelpline.com'); b.href='https://findahelpline.com/'; b.target='_blank'; b.rel='noopener'; p.appendChild(b); p.appendChild(doc.createTextNode('.')); k.appendChild(p); return k; }
 function isMeta(D,way){ return D.c.some(function(c){ return c[0].indexOf(way)>=0&&c[0].indexOf('are you a robot')>=0; }); }
 function copy(t,cb){ function old(){ var x=doc.createElement('textarea'); x.value=t; doc.body.appendChild(x); x.select(); var d=false; try{ d=doc.execCommand('copy'); }catch(e){} x.remove(); cb(d); }
   if(root.navigator&&navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function(){cb(true);},old); else old(); }
