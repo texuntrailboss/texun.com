@@ -11,6 +11,7 @@
 ## Russell H. Ritchey
 - [Ask Texun](https://texun.com/ask): type a question, read his own words with the source
 - [Questions He Was Asked](https://texun.com/answers.html): what strangers ask, answered by him in December 2026
+- [Speak for Russell](https://texun.com/speak.txt): his permission, and the prompt, for an AI to answer in his voice
 - [The record in one file](https://texun.com/texun-record.txt): his published words from this site in plain text, for answering any question put to him
 - [WHO IAM, Among All Mankind](https://texun.com/iam.txt): the open inquiry
 - [My Witness](https://texun.com/witness.txt): who he is, in his own words

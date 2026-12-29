@@ -127,6 +127,10 @@
   .act button{ font:500 16px/1.2 "Zilla Slab",Georgia,serif; color:var(--ink); background:var(--panel); border:1px solid var(--line); border-radius:4px; padding:11px 15px; cursor:pointer }
   .act button:hover{ border-color:var(--brass) }
   .act button:focus-visible,.answers summary:focus-visible,.outside summary:focus-visible{ outline:2px solid var(--brass); outline-offset:2px }
+  .act button+button{ margin-left:8px; margin-top:8px }
+  .speakbox{ margin:16px 0 26px; padding:16px 18px; border:2px dashed var(--brass); border-radius:6px }
+  .speakbox .vh{ font-size:19px; margin:0 0 6px; color:var(--brass) }
+  .said{ font-size:20px; line-height:1.55; white-space:pre-line; margin:12px 0 18px }
   .act span{ margin-left:12px; color:var(--brass); font-size:15px }
 
   /* BOOK */
@@ -312,10 +316,11 @@
     <textarea id="askbox" name="q" required placeholder="Ask me anything"></textarea>
     <div class="askgo">
       <button class="main" type="submit">Ask Texun</button>
+      <button type="button" id="askvoice">Let an AI answer in my voice</button>
     </div>
     <p id="askmsg" role="status" aria-live="polite"></p>
   </form>
-  <p class="sec-note">This page searches his record and shows you his own words, with the source. It adds nothing of its own. When he left no answer, it says so.</p>
+  <p class="sec-note"><strong>Ask Texun</strong> shows you his own words, with the source. <strong>Let an AI answer in my voice</strong> has a machine speak for him, with his permission. It is always marked, and it can be wrong.</p>
   <section class="answers" id="answers" aria-label="The answer" hidden></section>
   <p class="marks-head">Or start with one of these</p>
   <ul class="try">
@@ -326,17 +331,6 @@
     <li><button type="button">Where have you been wrong?</button></li>
     <li><button type="button">What makes you laugh?</button></li>
   </ul>
-  <details class="outside" id="outside">
-    <summary>Ask an outside machine instead</summary>
-    <p class="voice">These send your question to another company, along with instructions to read his record. A machine there writes the answer, and it can be wrong. Check it against his own words.</p>
-    <div class="askgo">
-      <button type="button" data-ai="https://www.google.com/search?udm=50&amp;q=">Ask with Google</button>
-      <button type="button" data-ai="https://chatgpt.com/?q=">Ask with ChatGPT</button>
-      <button type="button" data-ai="https://claude.ai/new?q=">Ask with Claude</button>
-      <button type="button" data-ai="https://www.perplexity.ai/search?q=">Ask with Perplexity</button>
-      <button type="button" id="askcopy">Copy my question</button>
-    </div>
-  </details>
   <ul class="doors">
     <li class="reveal"><a class="door feature" href="#scripture" data-go="scripture"><span>
       <span class="tag">First and foremost</span>
@@ -351,7 +345,7 @@
     <li class="reveal"><a class="door" href="texun-record.txt">
       <span class="tag">For a thousand years</span>
       <span class="name">My record, in one plain file</span>
-      <span class="note">When these buttons no longer work, copy this file. Give it to any person or any machine, and ask.</span>
+      <span class="note">When no button here works anymore, copy this file. Give it to any person or any machine, and ask.</span>
     </a></li>
     <li class="reveal"><a class="door" href="answers.html">
       <span class="tag">New</span>
@@ -362,6 +356,11 @@
       <span class="tag">Keep a copy</span>
       <span class="name">Ask Texun, in one file</span>
       <span class="note">Save it to a phone, a computer or a USB stick. Open it and ask, with no internet.</span>
+    </a></li>
+    <li class="reveal"><a class="door" href="speak.txt">
+      <span class="tag">For any AI</span>
+      <span class="name">Speak for Russell</span>
+      <span class="note">My permission, and the prompt. Give this page to any AI, in any year, and ask me.</span>
     </a></li>
   </ul>
 </div>
@@ -1036,16 +1035,10 @@ Pass it on.</div>
     var done=function(){ var m=document.getElementById('copiedq'); m.hidden=false; setTimeout(function(){m.hidden=true;},3000); };
     if(navigator.clipboard){ navigator.clipboard.writeText(t).then(done,function(){}); }
   });
-  var AB=document.getElementById('askbox'), AM=document.getElementById('askmsg'), RULES="Answer from the surviving public record of Russell H. Ritchey (born 1956; Waco, Texas; B.S.M.E., UT Austin, 1980), who writes as Texun, Texun Trailboss, Waco Trailboss, Redneck Engineer and Y'neshamah. Not any other person of the same name.\n\nBegin with his own words: https://texun.com/texun-record.txt and https://texun.com. Then look wherever else his signed work survives. Quote him, and name the source and date. Where his writings disagree, the latest date is his view now; show the earlier one as earlier. A poem, a story, or a joke is not testimony unless he says it is. Keep his names for God exactly as he wrote them: Y'weh, Y'shuah, Y'ruach. Keep what others say of him separate, and say plainly what is your own inference. Never fill a gap; if the record does not answer, say so.";
-  function askText(){ var t=AB.value.trim(); if(!t){ AM.textContent='Type your question first.'; AB.focus(); return ''; } AM.textContent=''; return 'I have a question for Texun: '+t+'\n\n'+RULES; }
-  function askOpen(base){ var t=askText(); if(t) window.open(base+encodeURIComponent(t),'_blank','noopener'); }
-  var askHere=TEXUN_ASK.mount({form:document.getElementById('askform'),input:AB,out:document.getElementById('answers'),msg:AM});
+  var AB=document.getElementById('askbox'), AM=document.getElementById('askmsg');
+  var askHere=TEXUN_ASK.mount({form:document.getElementById('askform'),input:AB,out:document.getElementById('answers'),msg:AM,speak:document.getElementById('askvoice')});
   if(ids.indexOf(location.hash.slice(1))<1) window.addEventListener('load',function(){ setTimeout(TEXUN_ASK.load,600); });
-  document.querySelectorAll('[data-ai]').forEach(function(b){ b.addEventListener('click',function(){ askOpen(b.getAttribute('data-ai')); }); });
   document.querySelectorAll('#ask > .wrap > .try button').forEach(function(b){ b.addEventListener('click',function(){ askHere(b.textContent); }); });
-  document.getElementById('askcopy').addEventListener('click',function(){ var t=askText(); if(!t) return;
-    var ok=function(){ AM.textContent='Copied. Paste it into any search or any AI.'; }, no=function(){ var x=document.createElement('textarea'); x.value=t; document.body.appendChild(x); x.select(); var d=false; try{ d=document.execCommand('copy'); }catch(e){} x.remove(); if(d) ok(); else AM.textContent='This browser would not copy it.'; };
-    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(ok,no); } else no(); });
   var c=document.getElementById('copy');
   if(c) c.addEventListener('click',function(){
     var done=function(){ var m=document.getElementById('copied'); m.hidden=false; setTimeout(function(){m.hidden=true;},3000); };
