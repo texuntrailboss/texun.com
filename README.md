@@ -16,6 +16,12 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 │                                 100puretexun.gif, 1796923250762_image.png (blue seal)
 ├── style.css                     Styles used by older pages
 ├── README.md · CNAME · LICENSE
+├── texun.txt                     START HERE: who he is, in his own words, about 4,600 words
+├── texun-answers.txt             146 questions, answered in his own words
+├── texun-life.txt · texun-faith.txt · texun-ai.txt · texun-papers.txt
+│   texun-worship.txt · texun-poems.txt · texun-help.txt · texun-awake.txt
+│                                 The record, one file for each subject
+├── texun-record.txt              The whole record, in one file
 ├── witness.txt                   The autobiography question as plain text
 ├── footprint.html                The Footprint Writes Back (essay, Dec 10, 2026)
 ├── bread-to-share.html           Bread to Share (guide, Dec 19, 2026) — read online
