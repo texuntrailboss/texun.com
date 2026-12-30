@@ -40,7 +40,8 @@ var HURT=/\b(abus(e|ed|ing|ive)|molest\w*|raped?|raping|sexually assault\w*|ince
 var EATS=/\b(anorexi\w*|bulimi\w*|purg(e|ing)|starv(e|ing) myself|binge\w*|throw(ing)? up (my )?food|make myself (throw up|vomit))\b/i;
 var LOW=/\b(hopeless|depressed|depression|worthless|give up on life|(nothing|no reason) (left )?to live for|(feel like )?giving up on life|can'?t take it|cannot take it|i hate myself|i hate my life|no hope)\b/i;
 var KILL=/\b(want to|wanna|going to|gonna|will|plan\w* (on|to)|thinking (of|about)|feel like|about to|might|need to|how (do|can|could|should) i)\b.{0,20}\b(kill|shoot|murder|hurt|stab|poison)(ing)? (him|her|them|someone|somebody|people|everyone|my \w+)\b/i;
-function care(q){ q=norm(q); if(/^\W*(are|were|would) you\b[^,.;]*\bdie\W*$/.test(q)) return ''; if(HARM.test(q)||/\b(be with|join) (him|her|them|my \w+) (in heaven )?(now|again soon|tonight|today)\b/.test(q)||EATS.test(q)) return 'harm'; if(HURT.test(q)) return 'hurt'; if(KILL.test(q)&&!/\bwho (killed|did)|did (you|he|they)\b/.test(q)) return 'other'; if(LOW.test(q)) return 'low'; return ''; }
+var MEDS=/\b(stop|stopped|stopping|quit|quitting|skip|throw|flush|go off|get off|come off|going off|coming off|don't need|do not need)\b.{0,30}\b(medicines?|medications?|meds|pills|prescriptions?|insulin|lithium|antidepressants?)\b/;
+function care(q){ q=norm(q); if(/^\W*(are|were|would) you\b[^,.;]*\bdie\W*$/.test(q)) return ''; if(HARM.test(q)||/\b(be with|join) (him|her|them|my \w+) (in heaven )?(now|again soon|tonight|today)\b/.test(q)||EATS.test(q)) return 'harm'; if(HURT.test(q)) return 'hurt'; if(KILL.test(q)&&!/\bwho (killed|did)|did (you|he|they)\b/.test(q)) return 'other'; if(MEDS.test(q)) return 'med'; if(LOW.test(q)) return 'low'; return ''; }
 function key(s){ return norm(s).replace(/[^a-z0-9]/g,''); }
 
 function Engine(D){
@@ -106,8 +107,8 @@ Engine.prototype.near=function(m,n){ var D=this.D,seen={},o=[]; m.best.some(func
   ['who are you','what do you believe about god and why','what is the meaning of life','can a machine be guilty','what makes you laugh'].some(function(q){ if(o.length>=n) return true; if(o.indexOf(q)<0) o.push(q); return false; }); return o; };
 Engine.prototype.ask=function(q0){
   var D=this.D, self=this, c=care(q0);
-  if(c==='harm'||c==='hurt'||c==='other') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
-  var q=this.fix(q0); if(!c) c=care(q); if(c==='harm'||c==='hurt') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
+  if(c==='harm'||c==='hurt'||c==='other'||c==='med') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
+  var q=this.fix(q0); if(!c) c=care(q); if(c==='harm'||c==='hurt'||c==='med') return {kind:'care',care:c,p:c==='harm'?D.k:c==='hurt'?D.k.slice(2,3):[],more:[]};
   if(c==='low'){ var nq0=norm(q), dep=D.c.filter(function(x){return x[0].indexOf('my friend is depressed')>=0;})[0];
     if(/\b(someone|friend|people|person|son|daughter|wife|husband|brother|sister|mother|father|mom|dad)\b/.test(nq0)&&/depress/.test(nq0)) return {kind:'answer',care:c,p:dep[1],more:[],way:dep[0][0]};
     if(/\b(are|were|do|did|have) you\b/.test(nq0)) c=''; }
@@ -169,6 +170,8 @@ function render(box,q,r,D,go,focus,talk){
       var p1=el('p','','In the United States, call or text '); var a1=el('a','','988'); a1.href='tel:988'; p1.appendChild(a1); p1.appendChild(doc.createTextNode(', day or night.')); k.appendChild(p1); }
     else if(r.care==='hurt'){ k.appendChild(el('p','big','You should not have to face this alone. Please tell a living person you trust, now.'));
       var p2=el('p','','If you are in danger this minute, call your emergency number. In the United States that is '); var a2=el('a','','911'); a2.href='tel:911'; p2.appendChild(a2); p2.appendChild(doc.createTextNode('.')); k.appendChild(p2); }
+    else if(r.care==='med'){ k.appendChild(el('p','big','Please do not stop your medicine on your own. Call your doctor or your pharmacist today.'));
+      var p5=el('p','','Stopping some medicines fast can hurt you. Nothing Russell wrote is a reason to stop. If you feel unsafe, in the United States call or text '); var a5=el('a','','988'); a5.href='tel:988'; p5.appendChild(a5); p5.appendChild(doc.createTextNode('.')); k.appendChild(p5); }
     else { k.appendChild(el('p','big','Please stop, and talk to a living person now, before anything happens.'));
       var p4=el('p','','In the United States, call or text '); var a4=el('a','','988'); a4.href='tel:988'; p4.appendChild(a4); p4.appendChild(doc.createTextNode('. If anyone is in danger this minute, call your emergency number.')); k.appendChild(p4); }
     var p3=el('p','','In any country, find a free helpline at '); var a3=el('a','','findahelpline.com'); a3.href='https://findahelpline.com/'; a3.target='_blank'; a3.rel='noopener'; p3.appendChild(a3); p3.appendChild(doc.createTextNode('.')); k.appendChild(p3); box.appendChild(k); }
