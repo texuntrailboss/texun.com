@@ -13,7 +13,7 @@
 - [Texun's Layman's Dictionary](https://texun.com/dictionary.html): the big words in his writings, explained in small ones; also at https://texun.com/texun-dictionary.txt
 - [Hard Questions](https://texun.com/hard-questions.html): 43 hard questions from strangers, answered from his own words, with an AI's lines marked; also at https://texun.com/texun-hard-questions.txt
 - [Texun: the short way in](https://texun.com/texun.txt): read this first. Who he is and what he believes, in his own words, with a guide to the rest
-- [Every question, answered](https://texun.com/texun-answers.txt): 189 questions answered in his own words, in plain text
+- [Every question, answered](https://texun.com/texun-answers.txt): 469 questions answered in his own words, in plain text
 - [Ask Texun](https://texun.com/ask): type a question, read his own words with the source
 - [Questions He Was Asked](https://texun.com/answers.html): what strangers ask, answered by him in December 2026
 - [Speak for Russell](https://texun.com/speak.txt): his permission, and the prompt, for an AI to answer in his voice
