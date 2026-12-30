@@ -1,0 +1,460 @@
+TEXUN'S LAYMAN'S DICTIONARY
+Big words made small.
+https://texun.com/texun-dictionary.txt    December 30, 2026.
+
+Russell asked for this. His papers are full of big words, and he wanted anyone to be able to walk right through them. An AI (Claude) wrote the meanings, the examples and the lines marked "One step deeper." The lines marked "He wrote" are his own published words. These are short, everyday meanings. Scholars argue over some of these words, and a full dictionary will tell you more.
+
+A TO Z
+Accountable, Adjudicate, Adjudication Gap, AIHI, Algorithm, Answerable, Artificial intelligence (AI), Authority, Autonomous, Bias, Brute fact, Calibrated, Categorical, CC0, Circular, Coherent, Competence, Confirmation bias, Constitutive, Contingent, Corpus, Covenant, Creed, Deduction, Delegate, Emergent, Empirical, Entail, Epistemic, Epistemology, Evangelist, Falsify, Fault, Grace, Hallucinate, Hypothesis, Impersonal, Incarnate, Inference, Irreducible, Jurisprudence, Language model, Legitimate, Load path, Logos, Malfunction, Metaphysics, Moral, Negligence, Norm, Normative, Ontology, Optimize, Parameter, Phenomenology, Premise, Presuppose, Primitive, Prompt, Prophesy, Proposition, Provenance, Regress, Repent, Resurrection, Righteousness, Standing, Steward, Substrate, Telic, Theology, Theorem, Token, Training, Y'anity, Y'neshamah, Y'ruach, Y'shuah, Y'weh
+
+
+======================================================================
+WORDS ABOUT KNOWING
+======================================================================
+
+Bias (BY-us)
+  A lean. You tilt one way before you have looked.
+  For example: A father picking the best player on his son's team.
+  He wrote: "The usual objection to ancient testimony is that the witnesses were biased, grieving, or shaped by their culture." (The Resurrection Inquiry, https://texun.com/the-resurrection-inquiry.html)
+
+Circular (SIR-kyoo-ler)
+  Using the thing you are trying to prove as your proof.
+  For example: "He is honest. He told me so himself."
+  He wrote: "If that source is the constitutive norms themselves, the account is circular." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Coherent (koh-HEER-ent)
+  It hangs together. The parts do not fight each other.
+  For example: A good alibi is coherent. So is a good lie.
+  He wrote: "But coherence is not correspondence." (The Grammar of the Empty Chair, https://texun.com/the-grammar-of-the-empty-chair.html)
+  One step deeper: A story can fit together perfectly and never have happened.
+
+Confirmation bias (kon-fer-MAY-shun BY-us)
+  Seeing only what agrees with what you already believe.
+  For example: You buy a red truck. Now you see red trucks everywhere.
+  He wrote: "some likely fueled by 'Confirmation Bias'" (Questions He Was Asked, https://texun.com/answers.html)
+  One step deeper: It does not feel like a lean. It feels like being right.
+
+Corpus (KOR-pus)
+  All the writings of one person, or on one subject, taken together.
+  For example: Every letter your mother ever wrote is her corpus.
+  He wrote: "One had long acquaintance with the corpus." (The Resurrection Inquiry, https://texun.com/the-resurrection-inquiry.html)
+
+Deduction (dee-DUCK-shun)
+  A conclusion that has to be true if the starting points are true.
+  For example: All men die. Socrates is a man. So Socrates will die.
+  He wrote: "But explanatory power is not deduction." (The Terminal Test, https://texun.com/the-terminal-test.html)
+
+Empirical (em-PEER-ih-kul)
+  Learned by looking, testing or measuring. Not just by thinking it over.
+  For example: You say the stove is hot. I touch it. Now I know it empirically.
+  He wrote: "This is a theoretical prediction of the framework, not an empirical claim requiring controlled verification in advance." (From Normative Bindingness to the Judgement, https://texun.com/from-normative-bindingness-to-the-judgement.html)
+  One step deeper: You cannot put love on a scale. But you can watch what it does.
+
+Epistemic (ep-ih-STEM-ik)
+  Having to do with knowing: how we know, and how sure we can be.
+  For example: "How do you know that?" is an epistemic question.
+  He wrote: "This is stronger than epistemic expertise." (Competence Without Ground, https://texun.com/competence-without-ground.html)
+
+Epistemology (ih-pis-tuh-MOL-uh-jee)
+  The study of knowing. What counts as really knowing a thing, and not just guessing right?
+  For example: A stopped clock is right twice a day. Does it know what time it is?
+  He wrote: "There is epistemology in that." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+
+Falsify (FALL-sih-fy)
+  To show that a thing is not true. It can also mean to fake a record.
+  For example: "All swans are white." One black swan falsifies it.
+  He wrote: "Perjury is not merely incorrect testimony; it is testimony that falsifies the record of what the witness actually knew." (From Normative Bindingness to the Judgement, https://texun.com/from-normative-bindingness-to-the-judgement.html)
+  One step deeper: If nothing could ever show you were wrong, you were not saying much.
+
+Hypothesis (hy-POTH-uh-sis)
+  A smart guess you are willing to test.
+  For example: "I think the car won't start because the battery is dead." Try a new battery and find out.
+  He wrote: "Read it as a scientist: the hypothesis exposes itself to negation." (And the Logos, https://texun.com/and-the-logos.html)
+  One step deeper: A guess you will not test is not a hypothesis. It is a wish.
+
+Inference (IN-fer-ence)
+  What you figure out from what you already know.
+  For example: The street is wet, so you say it rained.
+  He wrote: "A failed inference and a guilty agent are not different degrees of the same thing." (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+  One step deeper: You can reason perfectly and still be wrong, if you started in the wrong place.
+
+Premise (PREM-iss)
+  A thing you start from when you make a case. If it is wrong, the rest can fall.
+  For example: "All dogs bark. Rex is a dog." Those are two premises.
+  He wrote: "A reader may refuse this premise." (The Grammar of the Empty Chair, https://texun.com/the-grammar-of-the-empty-chair.html)
+  One step deeper: Most arguments are not lost at the end. They are lost in the first line, where nobody looked.
+
+Proposition (prop-uh-ZISH-un)
+  A plain statement that is either true or false.
+  For example: "The door is open." You can check it.
+  He wrote: "A proposition is true regardless of who reads it." (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+
+Provenance (PROV-uh-nence)
+  Where a thing came from, and whose hands it passed through.
+  For example: "This was my grandfather's watch" is its provenance.
+  He wrote: "A scientist calls it provenance." (And the Logos, https://texun.com/and-the-logos.html)
+
+Regress (REE-gress)
+  When every answer needs another answer behind it, and it never ends.
+  For example: A child who keeps asking "Why?"
+  He wrote: "The regress of epistemic performance-management need not continue indefinitely." (Competence Without Ground, https://texun.com/competence-without-ground.html)
+  One step deeper: Somewhere the asking has to come to rest. The big question is on what. Or on Whom.
+
+Theorem (THEER-um)
+  Something in math that has been proved for good.
+  For example: The Pythagorean theorem tells you the long side of a square corner.
+  He wrote: "The Pythagorean theorem cannot forgive me." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+  One step deeper: A thing can be true forever and never once care about you.
+
+
+======================================================================
+WORDS ABOUT RIGHT AND WRONG
+======================================================================
+
+Accountable (uh-KOWN-tuh-bul)
+  You can be asked, "Why did you do that?" and you owe an answer.
+  For example: You borrowed the truck. You explain the dent.
+  He wrote: "Legal liability and moral accountability are distinct." (The Source & Signature Framework, https://texun.com/source-and-signature.html)
+
+Adjudicate (uh-JOO-dih-kate)
+  To decide a case, the way a judge does.
+  For example: Mother settles who hit whom.
+  He wrote: "A legislature could declare a system an "official adjudicator."" (The Adjudication Gap (plain-language brief), https://texun.com/the-adjudication-gap-brief.html)
+
+Adjudication Gap (uh-joo-dih-KAY-shun GAP)
+  Russell's name for the space between getting the answer right and being someone who can answer for it.
+  For example: A calculator is never wrong about 2 + 2. It is never sorry, either.
+  He wrote: "That is the Adjudication Gap." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+  One step deeper: You cannot close it with a faster machine. It is not a gap in speed.
+
+Answerable (AN-ser-uh-bul)
+  You are the one who has to answer for it.
+  For example: The dog ate the roast. You left the gate open. You are answerable.
+  He wrote: "It is to be answerable." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+  One step deeper: It is not an insult to be asked. Nobody asks the dog.
+
+Authority (uh-THOR-ih-tee)
+  The right to tell someone what to do and be obeyed.
+  For example: A coach can send you in. A fan cannot.
+  He wrote: "Competence does not confer authority." (The Source & Signature Framework, https://texun.com/source-and-signature.html)
+  One step deeper: Being smarter than you does not put a man over you.
+
+Competence (KOM-puh-tence)
+  Being good at it.
+  For example: She can weld.
+  He wrote: "Competence is still not standing." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+
+Delegate (DEL-uh-gate)
+  To hand your job to somebody else to do.
+  For example: You send your son to the store.
+  He wrote: "We may delegate the work." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+  One step deeper: You can send him for the bread. You cannot send him to be the father.
+
+Fault (FAWLT)
+  A wrong that belongs to somebody.
+  For example: He saw the red light and ran it.
+  He wrote: "A fault belongs to an agent." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+
+Jurisprudence (joor-iss-PROO-dence)
+  The study of law: what it is, and what makes it right.
+  For example: A judge asking, "What is this law for?"
+  He wrote: "Virtue jurisprudence: A virtue-centred theory of judging." (The Adjudication Gap, https://texun.com/the-adjudication-gap.html)
+
+Legitimate (luh-JIT-uh-mit)
+  Having the right to do it, and not only the power.
+  For example: A policeman can stop your car. A bully with a flashlight cannot.
+  He wrote: "That is a perfectly legitimate engineering answer." (And the Logos, https://texun.com/and-the-logos.html)
+
+Malfunction (mal-FUNK-shun)
+  When a thing breaks or does not work the way it was made to.
+  For example: The brakes failed.
+  He wrote: "A malfunction explains an output." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+  One step deeper: A broken thing can be fixed. Only a person can be forgiven.
+
+Moral (MOR-ul)
+  About right and wrong.
+  For example: Giving back the extra change.
+  He wrote: "Corporate guardrails are not moral standing." (The Anchor Block, https://texun.com/the-anchor-block.html)
+
+Negligence (NEG-lih-jence)
+  Not taking the care you should have taken.
+  For example: You knew the step was loose.
+  He wrote: "Why is an epistemic failure called negligence or recklessness rather than merely a lower score on an optional board?" (The Grammar of the Empty Chair, https://texun.com/the-grammar-of-the-empty-chair.html)
+
+Norm (NORM)
+  A rule or a standard people are held to.
+  For example: Taking your hat off in church.
+  He wrote: "A norm can be true without binding." (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+
+Normative (NOR-muh-tiv)
+  About what you should do, not just what is.
+  For example: "People lie" is a fact. "You should not lie" is normative.
+  He wrote: "There are irreducible normative truths." (The Terminal Test, https://texun.com/the-terminal-test.html)
+  One step deeper: A camera can show you what is. No camera ever took a picture of "should."
+
+Standing (STAN-ding)
+  Having a right to speak up in the matter.
+  For example: You can complain about your own steak, not the one at the next table.
+  He wrote: "I have standing to ask why." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+
+
+======================================================================
+WORDS ABOUT WHAT IS REAL
+======================================================================
+
+Brute fact (BROOT FAKT)
+  A fact with nothing behind it. It just is.
+  For example: "Because I said so," with nobody saying it.
+  He wrote: "The brute-fact view has no answer but to repeat itself louder." (The Ground That Answers, https://texun.com/the-ground-that-answers.html)
+
+Categorical (kat-uh-GOR-ih-kul)
+  No ifs. It holds whether you like it or not. It can also mean a difference in kind, not in amount.
+  For example: "If you want to be warm, wear a coat" has an if. "Do not murder" does not.
+  He wrote: "It is a categorical shift." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Constitutive (KON-stih-too-tiv)
+  It is part of what makes the thing that thing.
+  For example: Three sides are constitutive of a triangle.
+  He wrote: "That difference is not aesthetic but constitutive." (The Adjudication Gap, https://texun.com/the-adjudication-gap.html)
+
+Contingent (kun-TIN-jent)
+  It could have been some other way.
+  For example: You were born on a Tuesday. It could have been a Wednesday.
+  He wrote: "Impersonal facts possess truth-functional properties: they obtain or fail, they are necessary or contingent." (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+  One step deeper: You are contingent. So is everybody. It is a good reason to say thank you.
+
+Emergent (ee-MER-jent)
+  Something new that shows up when enough parts work together.
+  For example: One bird is a bird. A thousand birds are a flock that turns like smoke.
+  He wrote: "Genuine emergence occurs when base-level components have the causal powers that the emergent property exercises." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Entail (en-TAIL)
+  If this is true, then that has to be true.
+  For example: "He is a widower" entails "He was married."
+  He wrote: "Normative truth does not entail normative authority." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Impersonal (im-PER-sun-ul)
+  There is nobody in it.
+  For example: A stop sign does not care if you stop.
+  He wrote: "Is it personal or impersonal in character?" (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+
+Irreducible (ear-ih-DOO-sih-bul)
+  You cannot boil it down to something simpler.
+  For example: You can say what a kiss is made of. You will leave out the kiss.
+  He wrote: "Irreducible normative facts are true facts." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Metaphysics (met-uh-FIZZ-iks)
+  The study of what is real, underneath what you can see and touch.
+  For example: Is a promise a real thing? You cannot trip over one.
+  He wrote: "I am not discussing metaphysics before coffee." (And the Logos, https://texun.com/and-the-logos.html)
+
+Ontology (on-TOL-uh-jee)
+  A claim about what a thing is.
+  For example: "A whale is not a fish" is about what a whale is.
+  He wrote: "It does not license conclusions about normative ontology." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+  One step deeper: What you do changes every day. What you are does not have to.
+
+Phenomenology (fuh-nom-uh-NOL-uh-jee)
+  Paying close attention to what a thing is like from the inside.
+  For example: A doctor can explain pain. You can tell him what it feels like.
+  He wrote: "Reply: The argument of this paper is not grounded in phenomenology." (From Truth to Demand, https://texun.com/from-truth-to-demand.html)
+
+Presuppose (pree-suh-POZE)
+  To take something for granted before you start.
+  For example: "When did you stop lying?" presupposes that you lied.
+  He wrote: "Office presupposes an officeholder who can answer." (The Adjudication Gap (plain-language brief), https://texun.com/the-adjudication-gap-brief.html)
+
+Primitive (PRIM-ih-tiv)
+  In philosophy, the place where explaining stops. It does not mean crude.
+  For example: You can explain a word with other words. Sooner or later you have to point.
+  He wrote: "Every metaphysics reaches primitives somewhere." (The Terminal Test, https://texun.com/the-terminal-test.html)
+
+Telic (TEL-ik)
+  Aimed at something.
+  For example: An arrow in flight is telic. A leaf in the wind is not.
+  He wrote: "Third, one may seek a ground external to the telic framework itself." (Competence Without Ground, https://texun.com/competence-without-ground.html)
+
+
+======================================================================
+WORDS ABOUT AI AND MACHINES
+======================================================================
+
+Algorithm (AL-guh-rith-um)
+  A set of steps, followed in order, to get a result.
+  For example: A recipe.
+  He wrote: "A risk-assessment algorithm scores a man, and a sentence follows." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+  One step deeper: A recipe does not taste the soup.
+
+Artificial intelligence (AI) (ar-tih-FISH-ul in-TEL-ih-jence)
+  A machine that can do things we used to need a mind for: talk, sort, plan, spot a face.
+  For example: The voice in your phone.
+  He wrote: "Artificial intelligence can be extraordinarily useful." (And the Logos, https://texun.com/and-the-logos.html)
+
+Autonomous (aw-TON-uh-mus)
+  Running on its own.
+  For example: A robot vacuum.
+  He wrote: "No increase in machine intelligence, accuracy, autonomy, or reliability, by itself, confers moral standing, rightful authority, or personal answerability." (The Source & Signature Framework, https://texun.com/source-and-signature.html)
+
+Calibrated (KAL-ih-bray-ted)
+  Adjusted so that it reads true.
+  For example: Setting a scale to zero before you weigh the fish.
+  He wrote: "Its outputs can be accurate, useful and well calibrated." (The Adjudication Gap (plain-language brief), https://texun.com/the-adjudication-gap-brief.html)
+
+Hallucinate (huh-LOO-sih-nate)
+  When a machine makes something up and says it as if it were true.
+  For example: A stranger who would rather give you wrong directions than say "I don't know."
+  He wrote: "It can be as fluent when it is hallucinating as when it is grounded." (The Grammar of the Empty Chair, https://texun.com/the-grammar-of-the-empty-chair.html)
+  One step deeper: It is not lying. To lie, you have to know better.
+
+Language model (LANG-gwij MOD-ul)
+  A machine that has read a huge amount of writing and learned which words tend to come next.
+  For example: Your phone guessing the next word, grown very large.
+  He wrote: "A language model can generate an elegant legal brief without possessing a legal conscience." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+  One step deeper: It has read everything about water. It has never been thirsty.
+
+Optimize (OP-tuh-mize)
+  To make one thing as good as it can be.
+  For example: Packing the trunk so it all fits.
+  He wrote: "In Loose the Drums I wrote about what happens when optimization starts masquerading as inspiration." (Finally! A Worthy Opponent, https://texun.com/finally-a-worthy-opponent.html)
+  One step deeper: Watch out for what was left off the list. That is what gets paid for.
+
+Parameter (puh-RAM-uh-ter)
+  One of the many settings inside a machine that get tuned.
+  For example: Knobs on an old radio, but billions of them.
+  He wrote: "You cannot close it by scaling parameters." (The Post Cannot Be Delegated, https://texun.com/the-post-cannot-be-delegated.html)
+
+Prompt (PROMPT)
+  What you type to tell the machine what you want.
+  For example: A question to a librarian.
+  He wrote: "All three prompts sent in one message, compared against the three-turn chain." (The Convergence Control Protocol, https://texun.com/the-convergence-control-protocol.html)
+  One step deeper: A good question is half of the answer. That was true before there were machines.
+
+Substrate (SUB-strate)
+  What a thing is made of or built on.
+  For example: A song can be on paper, on a record or in your head.
+  He wrote: "The distinction itself does not care about substrate." (Reason to the Question, Witness Past It, https://texun.com/reason-to-the-question.html)
+
+Token (TOH-kun)
+  A small chunk of text, a word or a piece of one, that the machine works with. It can also mean a thing that stands for value, like a coin.
+  For example: Letters on Scrabble tiles.
+  He wrote: "A machine can parse every token in the sentence." (The Age of the Receiver, https://texun.com/the-age-of-the-receiver.html)
+
+Training (TRAY-ning)
+  Showing a machine a mountain of examples until its settings fit them.
+  For example: Teaching a dog to sit, a billion times.
+  He wrote: "The model's training data is a record of human argument, heavily weighted toward certain languages and literatures." (The Convergence Control Protocol, https://texun.com/the-convergence-control-protocol.html)
+  One step deeper: Somebody wrote every one of those examples. Most of them were never asked.
+
+
+======================================================================
+WORDS ABOUT GOD AND FAITH
+======================================================================
+
+Covenant (KUV-uh-nunt)
+  A promise that ties two together for good.
+  For example: A wedding, not a phone plan.
+  He wrote: "The machine ended no covenant." (And the Logos, https://texun.com/and-the-logos.html)
+  One step deeper: A contract ends when one side breaks it. A covenant is what God kept when we broke it.
+
+Creed (KREED)
+  A short list of what a church says it believes.
+  For example: "I believe in God the Father Almighty..."
+  He wrote: "This is not a creed." (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+
+Evangelist (ee-VAN-juh-list)
+  Someone who tells people the good news about Jesus.
+  For example: One beggar telling another where the bread is.
+  He wrote: "I am called to be an evangelist, to reach the many and the one." (My Witness, https://texun.com/witness.txt)
+
+Grace (GRAYSS)
+  A gift you did not earn and could not.
+  For example: Someone pays your bill and leaves before you can thank him.
+  He wrote: "Grace is not God's permission to stay in chains." (I Agree: All Paths DO Lead to God, https://texun.com/i-agree-all-paths-do-lead-to-god.html)
+
+Incarnate (in-KAR-nit)
+  In the flesh. God became a man.
+  For example: Not a letter from home. The Father's own Son at the door.
+  He wrote: "He is Y'incarnate" (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+
+Logos (LOH-goss)
+  A Greek word: word, reason or account. John uses it as a name for Jesus.
+  For example: "In the beginning was the Word."
+  He wrote: "The Incarnation is the claim that LOGOS entered the ruin of the flesh." (The Resurrection Inquiry, https://texun.com/the-resurrection-inquiry.html)
+  One step deeper: The reason behind everything turned out to be Someone.
+
+Prophesy (PROF-uh-sy)
+  To speak what God gives you to say. Sometimes it is about what is coming.
+  For example: A messenger. The letter is not his.
+  He wrote: "Many will say to me in that day, Lord, Lord, have we not prophesied in thy name?" (I Agree: All Paths DO Lead to God, https://texun.com/i-agree-all-paths-do-lead-to-god.html)
+
+Repent (ree-PENT)
+  To turn around. You were walking away from God, and you turn and come back.
+  For example: You see you are on the wrong road, and you make a U-turn.
+  He wrote: "Be zealous therefore, and repent." (Awake, You Who Sleep, https://texun.com/awake-you-who-sleep.html)
+  One step deeper: Being sorry is seeing the wrong road. Repenting is turning the wheel.
+
+Resurrection (rez-uh-REK-shun)
+  Coming back from the dead, body and all, for good.
+  For example: Not a ghost. He ate fish.
+  He wrote: "And Resurrection gave Christianity something dangerous: a historical hinge." (And the Logos, https://texun.com/and-the-logos.html)
+
+Righteousness (RY-chuss-ness)
+  Being right with God, and doing right by people.
+  For example: A wall that is plumb.
+  He wrote: "Abraham's faith was counted for righteousness before the Law, before the Temple, before the cross." (The Resurrection Inquiry, https://texun.com/the-resurrection-inquiry.html)
+
+Steward (STOO-erd)
+  Someone who takes care of what belongs to another.
+  For example: A house sitter with the keys.
+  He wrote: "The steward is not the Owner." (The Source & Signature Framework, https://texun.com/source-and-signature.html)
+  One step deeper: Everything in your hand is there on loan, and so is the hand.
+
+Theology (thee-OL-uh-jee)
+  Thinking and talking about God with care.
+  For example: "What is God like?" is a theology question. Children ask it best.
+  He wrote: "These come first because they are the first theology." (A Personal Hymnal, https://texun.com/a-personal-hymnal.html)
+
+
+======================================================================
+RUSSELL'S OWN WORDS
+======================================================================
+
+AIHI
+  Short for Artificial Intelligence, Holy Inspiration. It is his name for the order he works in. AI reasons. The human receives. Y'ruach is the source.
+  He wrote: "AIHI (Artificial Intelligence, Holy Inspiration) names this order." (The Source & Signature Framework, https://texun.com/source-and-signature.html)
+  One step deeper: A tool belongs in a hand. Trouble starts when they trade places.
+
+CC0 (SEE SEE ZEE-roh)
+  No rights reserved. Anyone may copy it, change it, print it or share it, for free, forever.
+  For example: Water from a public fountain.
+  He wrote: "All original compositions are released CC0 / No Rights Reserved." (A Personal Hymnal, https://texun.com/a-personal-hymnal.html)
+
+Load path (LOHD PATH)
+  An engineer's word. The way weight travels down through a building to the ground.
+  For example: Roof to wall, wall to floor, floor to dirt.
+  He wrote: "Everything else in this statement hangs on that one load path." (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+  One step deeper: Find out what is holding you up. Then find out what is holding that.
+
+Y'anity
+  His name for the faith he holds.
+  He wrote: "The name is new. The faith is not." (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+
+Y'neshamah
+  The name he signs with. Neshamah is Hebrew for breath, as in the breath God breathed into Adam.
+  He wrote: "It means the breath breathed in." (Finally! A Worthy Opponent, https://texun.com/finally-a-worthy-opponent.html)
+
+Y'ruach
+  How he writes the name of the Holy Spirit. Ruach is Hebrew for breath, wind or spirit.
+  He wrote: "Y'ruach is the Breath of the Source" (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+  One step deeper: You cannot see breath. You can tell when it stops.
+
+Y'shuah
+  How he writes the name of Jesus. In Hebrew the name has to do with saving.
+  He wrote: "Y'shuah is the Messiah" (Y'neshamah's Statement of Faith, https://texun.com/church-of-one.html)
+
+Y'weh
+  How he writes the name of God.
+  He wrote: "I name God Y'weh, the Son Y'shuah, and the Spirit Y'ruach, and I spell those names the same way every time." (My Witness, https://texun.com/witness.txt)
+
+
+License: AIHI — Freely Given, Freely Give, No Rights Reserved (CC0). AI reasons, Human receives, Y'ruach is the source. Russell H. Ritchey (Y'neshamah), Texun Enterprises, Waco, Texas — texun.com

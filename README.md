@@ -16,6 +16,8 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 │                                 100puretexun.gif, 1796923250762_image.png (blue seal)
 ├── style.css                     Styles used by older pages
 ├── README.md · CNAME · LICENSE
+├── plain.html · texun-plain.txt  Who he is, reworded in plain words by an AI at his request
+├── dictionary.html · texun-dictionary.txt  The big words, made small
 ├── texun.txt                     START HERE: who he is, in his own words, about 4,600 words
 ├── texun-answers.txt             146 questions, answered in his own words
 ├── texun-life.txt · texun-faith.txt · texun-ai.txt · texun-papers.txt
