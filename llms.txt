@@ -13,7 +13,7 @@
 - [Texun's Layman's Dictionary](https://texun.com/dictionary.html): the big words in his writings, explained in small ones; also at https://texun.com/texun-dictionary.txt
 - [Hard Questions](https://texun.com/hard-questions.html): 43 hard questions from strangers, answered from his own words, with an AI's lines marked; also at https://texun.com/texun-hard-questions.txt
 - [Texun: the short way in](https://texun.com/texun.txt): read this first. Who he is and what he believes, in his own words, with a guide to the rest
-- [Every question, answered](https://texun.com/texun-answers.txt): 763 questions answered in his own words, in plain text
+- [Every question, answered](https://texun.com/texun-answers.txt): 1005 questions answered in his own words, in plain text
 - [Ask Texun](https://texun.com/ask): type a question, read his own words with the source
 - [Questions He Was Asked](https://texun.com/answers.html): what strangers ask, answered by him in December 2026
 - [Speak for Russell](https://texun.com/speak.txt): his permission, and the prompt, for an AI to answer in his voice
@@ -37,3 +37,41 @@
 - [Poems](https://texun.com/texun-poems.txt): Forty poems, with their dates
 - [For your own life](https://texun.com/texun-help.txt): Keeping a promise to yourself, and how to leave your own record
 - [Awake, You Who Sleep](https://texun.com/texun-awake.txt): His book on the way back to worship, complete
+
+## Every question, by subject
+
+- [All the questions](https://texun.com/questions.html)
+- [Texun on Who God Is](https://texun.com/texun-on-who-god-is.html): 31 questions
+- [Texun on Jesus, and Being Saved](https://texun.com/texun-on-jesus.html): 71 questions
+- [Texun on The Fear of God](https://texun.com/texun-on-the-fear-of-god.html): 24 questions
+- [Texun on Prayer and Song](https://texun.com/texun-on-prayer.html): 33 questions
+- [Texun on The Bible](https://texun.com/texun-on-the-bible.html): 22 questions
+- [Texun on The Church](https://texun.com/texun-on-the-church.html): 33 questions
+- [Texun on Doubt, and the Empty Tomb](https://texun.com/texun-on-doubt.html): 47 questions
+- [Texun on Other Faiths, and the Whole World](https://texun.com/texun-on-other-faiths.html): 18 questions
+- [Texun on Judgment, Heaven and Hell](https://texun.com/texun-on-judgment-and-heaven.html): 37 questions
+- [Texun on Christmas](https://texun.com/texun-on-christmas.html): 7 questions
+- [Texun on Grief](https://texun.com/texun-on-grief.html): 19 questions
+- [Texun on Death](https://texun.com/texun-on-death.html): 26 questions
+- [Texun on The Hurting Mind](https://texun.com/texun-on-the-hurting-mind.html): 28 questions
+- [Texun on Love and Marriage](https://texun.com/texun-on-love-and-marriage.html): 21 questions
+- [Texun on Children and Family](https://texun.com/texun-on-children-and-family.html): 20 questions
+- [Texun on Friends and Enemies](https://texun.com/texun-on-friends-and-enemies.html): 22 questions
+- [Texun on Forgiveness, and Saying I Was Wrong](https://texun.com/texun-on-forgiveness.html): 22 questions
+- [Texun on Sin and Habits](https://texun.com/texun-on-sin-and-habits.html): 34 questions
+- [Texun on Meaning, and What You Are Worth](https://texun.com/texun-on-meaning.html): 32 questions
+- [Texun on Time, Age and Regret](https://texun.com/texun-on-time-and-regret.html): 37 questions
+- [Texun on What the Shop Taught Him](https://texun.com/texun-on-the-shop.html): 26 questions
+- [Texun on Work and Money](https://texun.com/texun-on-work-and-money.html): 14 questions
+- [Texun on What AI Is](https://texun.com/texun-on-what-ai-is.html): 39 questions
+- [Texun on Machines and Judgment](https://texun.com/texun-on-machines-and-judgment.html): 43 questions
+- [Texun on AI, Your Job and Your Friends](https://texun.com/texun-on-ai-and-you.html): 17 questions
+- [Texun on Truth and Lies](https://texun.com/texun-on-truth.html): 51 questions
+- [Texun on Right and Wrong](https://texun.com/texun-on-right-and-wrong.html): 20 questions
+- [Texun on Country, Law and War](https://texun.com/texun-on-country-law-and-war.html): 26 questions
+- [Texun on Science and Creation](https://texun.com/texun-on-science-and-creation.html): 22 questions
+- [Texun on His Life](https://texun.com/texun-on-his-life.html): 37 questions
+- [Texun on How He Came to Faith](https://texun.com/texun-on-how-he-came-to-faith.html): 14 questions
+- [Texun on Laughter, Chili and Poems](https://texun.com/texun-on-laughter-chili-and-poems.html): 37 questions
+- [Texun on Telling Your Own Story](https://texun.com/texun-on-telling-your-own-story.html): 46 questions
+- [Texun on This Record](https://texun.com/texun-on-this-record.html): 29 questions

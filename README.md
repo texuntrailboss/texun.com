@@ -20,7 +20,7 @@ Waco, Texas · Freely Given — Freely Give — No Rights Reserved
 ├── dictionary.html · texun-dictionary.txt  The big words, made small
 ├── hard-questions.html · texun-hard-questions.txt  43 hard questions from strangers, answered from his own words
 ├── texun.txt                     START HERE: who he is, in his own words, about 4,600 words
-├── texun-answers.txt             763 questions, answered in his own words
+├── texun-answers.txt             1005 questions, answered in his own words
 ├── texun-life.txt · texun-faith.txt · texun-ai.txt · texun-papers.txt
 │   texun-worship.txt · texun-poems.txt · texun-help.txt · texun-awake.txt
 │                                 The record, one file for each subject
