@@ -145,7 +145,7 @@ if(typeof module!=='undefined'&&module.exports){ module.exports=api; return; }
 root.TEXUN_ASK=api;
 
 /* ---------- what the visitor sees ---------- */
-var doc=root.document, eng=null, wait=null;
+var doc=root.document, eng=null, wait=null, seen={};
 function el(t,c,x){ var e=doc.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e; }
 function ready(cb,fail){
   if(eng) return cb(eng);
@@ -188,7 +188,7 @@ function choices(box,q,r,D,ok2){ var z=(D.z&&D.z[r.i])||['',-1], bar=el('div','p
     r.p.forEach(function(p){ var a=eng&&eng.around(p); if(!a){ main.appendChild(card(D,p)); return; } if(used.some(function(u){return a.a<=u[1]&&a.b>=u[0];})){ if(!used.some(function(u){return a.a>=u[0]&&a.b<=u[1];})) main.appendChild(card(D,p)); return; } used.push([a.a,a.b]); main.appendChild(card(D,a.p)); });
     (r.more||[]).forEach(function(p){ main.appendChild(card(D,p)); });
     main.appendChild(el('p','voice','Want the whole piece? Tap its name under the words.'));
-    if(r.by&&r.by.length&&choices.go){ main.appendChild(el('p','voice','He was also asked:')); main.appendChild(asks(r.by,choices.go)); } });
+ });
   if(ok2&&z[1]!==-1) add('Redneck Answer',function(){
     if(z[1]){ var s=el('section','speakbox redneck'); s.appendChild(el('p','voice','An AI wrote this for fun, saying his answer the way a Texas redneck engineer might. These are not his own words.')); s.appendChild(el('div','said',z[1])); main.appendChild(s); }
     else { var v=el('section','speakbox redneck'); main.appendChild(v); voice(v,q,r,D,RED); } });
@@ -219,11 +219,14 @@ function render(box,q,r,D,go,focus,talk){ choices.go=go;
   r.p.forEach(function(p,i){ top.appendChild(card(D,p)); if(!i&&r.way&&D.c.some(function(c){ return c[0].indexOf(r.way)>=0&&c[0].indexOf('my baby died')>=0; })) box.appendChild(reach()); });
   if(r.more&&r.more.length){ var d=el('details','more'); d.appendChild(el('summary','','More from his record')); r.more.forEach(function(p){ d.appendChild(card(D,p)); }); top.appendChild(d); }
   if(r.near&&r.near.length){ var nh=el('p','voice','He did answer these:'); nh.id='didanswer'; box.appendChild(nh); box.appendChild(asks(r.near,go)); }
+  if(r.kind==='answer') seen[r.i]=1;
+  if(r.kind==='answer'&&ok2&&D.n&&D.n[r.i]&&D.n[r.i].length){ var nx=D.n[r.i].filter(function(i){ return !seen[i]; }).slice(0,3); if(!nx.length) nx=D.n[r.i].slice(0,3); box.appendChild(el('p','voice next','You might ask next:')); box.appendChild(asks(nx.map(function(i){ return D.c[i][0][0]; }),go)); }
   if(!r.care){ var act=el('div','act'), cp=el('button','','Copy a link to this answer'), ok=el('span'); cp.type='button'; ok.setAttribute('role','status');
     cp.addEventListener('click',function(){ copy('https://texun.com/ask?q='+encodeURIComponent(q).replace(/%20/g,'+'),function(d){ ok.textContent=d?'Copied. Send it to a friend.':'This browser would not copy it.'; }); });
     if(ok2&&!talk&&r.kind!=='none'){ var vo=el('button','','Let an AI answer in my voice'); vo.type='button'; vo.addEventListener('click',function(){ vo.remove(); voice(vb,q,r,D); vb.scrollIntoView({block:'start'}); }); act.appendChild(vo); }
     act.appendChild(cp); act.appendChild(ok); box.appendChild(act); }
-  if(go.home){ var hm=el('div','act home'), hb=el('button','','Ask another question'); hb.type='button'; hb.addEventListener('click',go.home); hm.appendChild(hb); box.appendChild(hm); }
+  if(go.home){ var hm=el('div','act home'), hb=el('button','','Ask another question'); hb.type='button'; hb.addEventListener('click',go.home); hm.appendChild(hb);
+    if(ok2&&D.o&&D.o.length){ var sp=el('button','','Surprise me'); sp.type='button'; sp.addEventListener('click',function(){ var n; do{ n=D.c[D.o[Math.floor(Math.random()*D.o.length)]][0][0]; }while(D.o.length>1&&key(n)===key(q)); go(nice(n)); }); hm.appendChild(sp); } box.appendChild(hm); }
   if(focus){ try{ h.focus({preventScroll:true}); }catch(e){ h.focus(); } h.scrollIntoView({block:'start'}); }
 }
 /* ---- an AI speaks in his voice, by his permission; always labeled, never in a crisis ---- */
